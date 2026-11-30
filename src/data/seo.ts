@@ -1,14 +1,14 @@
 /** Canonical site URL used for SEO, sitemap, and social previews. Update when domain is live. */
 export const siteUrl = 'https://nicleinc.com';
 
-export const siteName = 'Nicle Inc';
+export const siteName = 'Nicle, Inc.';
 
 export const defaultSeo = {
-  title: 'Nicle Inc | AI Software, Social Platforms & the Nicer Ecosystem',
+  title: 'Nicle, Inc. | AI Software, Social Platforms & the Nicer Ecosystem',
   description:
-    'Nicle Inc builds the Nicer ecosystem: AI-powered communication and social products for positive human connection.',
+    'Nicle, Inc. builds the Nicer ecosystem: AI-powered communication and social products for positive human connection.',
   image: '/og-default.png',
-  imageAlt: 'Nicle Inc — building the future of artificial intelligence and human connection',
+  imageAlt: 'Nicle, Inc. — building the future of artificial intelligence and human connection',
   type: 'website' as const,
   twitterCard: 'summary_large_image' as const,
 };
@@ -16,7 +16,7 @@ export const defaultSeo = {
 export const organizationSchema = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
-  name: 'Nicle Inc',
+  name: 'Nicle, Inc.',
   legalName: 'Nicle, Inc.',
   identifier: [
     {
@@ -46,7 +46,7 @@ export const organizationSchema = {
   areaServed: 'Worldwide',
   url: siteUrl,
   logo: `${siteUrl}/nicle-n-512.png`,
-  foundingDate: '2026-05',
+  foundingDate: '2026-11-17',
   parentOrganization: {
     '@type': 'Organization',
     name: 'All Things Web Technology Inc.',

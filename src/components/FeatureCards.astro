@@ -10,7 +10,7 @@ const highlights = [
   {
     kind: 'wave',
     eyebrow: 'Social operating system',
-    title: 'nicerwave',
+    title: 'Nicer Wave',
     text: 'A creator platform where every voice is heard, even with no followers. Grow your NicerWorth and make the app your own.',
     href: '/nicerwave',
     logo: nicerwaveLogo,
@@ -19,7 +19,7 @@ const highlights = [
   {
     kind: 'ai',
     eyebrow: 'Our own AI',
-    title: 'Nicer AI & nicer ai plus',
+    title: 'Nicer AI & Nicer AI Plus',
     text: 'Our own family of AI models, and the assistant built on them: chat, code, documents, images and music.',
     href: '/nicer-ai-plus',
     logo: nicerAiLogo,
@@ -28,7 +28,7 @@ const highlights = [
   {
     kind: 'voice',
     eyebrow: 'AI voice messaging',
-    title: 'nicerapp',
+    title: 'NicerApp',
     text: 'Say “Hey Nicer” to message and call hands-free, even on 2G and in your own language.',
     href: '/nicerapp',
     logo: nicerappLogo,
@@ -36,7 +36,7 @@ const highlights = [
   },
 ];
 
-// Static waveform shapes: a voice note on nicerwave, live dictation on nicerapp.
+// Static waveform shapes: a voice note on Nicer Wave, live dictation on NicerApp.
 const noteBars = [0.3, 0.55, 0.8, 0.45, 0.95, 0.6, 0.35, 0.7, 1, 0.5, 0.65, 0.3, 0.85, 0.55, 0.4, 0.75, 0.5, 0.3, 0.6, 0.45, 0.25, 0.4];
 const liveBars = [0.35, 0.6, 0.9, 0.55, 1, 0.7, 0.4, 0.85, 0.5];
 ---
@@ -57,7 +57,7 @@ const liveBars = [0.35, 0.6, 0.9, 0.55, 1, 0.7, 0.4, 0.85, 0.5];
         <a href={card.href} class="cardLink">
           <div class:list={['cardVisual', `scene-${card.kind}`]} aria-hidden="true">
 
-            {/* ---------- nicerwave: a post in the For you feed ---------- */}
+            {/* ---------- Nicer Wave: a post in the For you feed ---------- */}
             {card.kind === 'wave' && (
               <div class="device">
                 <div class="screen">
@@ -119,12 +119,12 @@ const liveBars = [0.35, 0.6, 0.9, 0.55, 1, 0.7, 0.4, 0.85, 0.5];
               </div>
             )}
 
-            {/* ---------- Nicer AI: the nicer ai plus desktop window ---------- */}
+            {/* ---------- Nicer AI: the Nicer AI Plus desktop window ---------- */}
             {card.kind === 'ai' && (
               <div class="appWindow">
                 <div class="windowBar">
                   <span class="lights"><i></i><i></i><i></i></span>
-                  <span class="windowTitle">nicer ai plus</span>
+                  <span class="windowTitle">Nicer AI Plus</span>
                 </div>
                 <div class="chatHead">
                   <span class="modelPick">
@@ -149,7 +149,7 @@ const liveBars = [0.35, 0.6, 0.9, 0.55, 1, 0.7, 0.4, 0.85, 0.5];
               </div>
             )}
 
-            {/* ---------- nicerapp: dictating a message in Pidgin ---------- */}
+            {/* ---------- NicerApp: dictating a message in Pidgin ---------- */}
             {card.kind === 'voice' && (
               <div class="device">
                 <div class="screen">
@@ -218,6 +218,8 @@ const liveBars = [0.35, 0.6, 0.9, 0.55, 1, 0.7, 0.4, 0.85, 0.5];
       </article>
     ))}
   </div>
+
+  <p class="cardsNote">App screens are illustrations. Names and figures shown are sample data.</p>
 
   <div class="cardsCta" data-scroll-reveal>
     <a href="/products" class="btnPrimary">View all products</a>
@@ -395,7 +397,7 @@ const liveBars = [0.35, 0.6, 0.9, 0.55, 1, 0.7, 0.4, 0.85, 0.5];
     height: 26px;
   }
 
-  /* ---------- nicerwave ---------- */
+  /* ---------- Nicer Wave ---------- */
   .waveTop {
     display: flex;
     align-items: center;
@@ -662,7 +664,7 @@ const liveBars = [0.35, 0.6, 0.9, 0.55, 1, 0.7, 0.4, 0.85, 0.5];
     animation: caretBlink 1s steps(1) infinite;
   }
 
-  /* ---------- nicerapp ---------- */
+  /* ---------- NicerApp ---------- */
   .convHead {
     display: flex;
     align-items: center;
@@ -850,6 +852,14 @@ const liveBars = [0.35, 0.6, 0.9, 0.55, 1, 0.7, 0.4, 0.85, 0.5];
     transform: translate(2px, -2px);
     color: var(--cardAccent);
     border-color: color-mix(in srgb, var(--cardAccent) 45%, transparent);
+  }
+
+  .cardsNote {
+    max-width: 1280px;
+    margin: 1rem auto 0;
+    text-align: center;
+    font-size: 0.78rem;
+    color: var(--colorTextMuted);
   }
 
   .cardsCta {

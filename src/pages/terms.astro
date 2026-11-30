@@ -1,0 +1,102 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import LegalDoc from '../components/LegalDoc.astro';
+
+const sections = [
+  { id: 'agreement', title: 'Agreement' },
+  { id: 'who-we-are', title: 'Who we are' },
+  { id: 'our-apps', title: 'Our apps' },
+  { id: 'using-the-site', title: 'Using this website' },
+  { id: 'intellectual-property', title: 'Intellectual property' },
+  { id: 'links', title: 'Links to other sites' },
+  { id: 'disclaimer', title: 'Disclaimer' },
+  { id: 'liability', title: 'Limitation of liability' },
+  { id: 'changes', title: 'Changes to these terms' },
+  { id: 'contact', title: 'Contact us' },
+];
+---
+
+<BaseLayout
+  title="Terms of Service | Nicle, Inc."
+  description="The terms that apply when you use nicleinc.com, the website of Nicle, Inc."
+  canonical="/terms"
+>
+  <Header />
+  <main>
+    <LegalDoc title="Terms of Service" updated="30 November 2026" {sections}>
+      <h2 id="agreement">Agreement</h2>
+      <p>
+        These terms apply to your use of the nicleinc.com website. By using the site, you agree to
+        them. If you do not agree, please do not use the site.
+      </p>
+
+      <h2 id="who-we-are">Who we are</h2>
+      <p>
+        The site is operated by <strong>Nicle, Inc.</strong>, a Delaware corporation (Reg. No.
+        10843843), 131 Continental Drive, Suite 305, Newark, New Castle County, Delaware 19713, together
+        with <strong>Nicle PLC</strong> (RC 9906392), 1 Nicle Way, Port Harcourt 500101, Rivers,
+        Nigeria. Nicle is a subsidiary of All Things Web Technology Inc.
+      </p>
+
+      <h2 id="our-apps">Our apps</h2>
+      <p>
+        Our apps, NicerApp, Nicer Wave and Nicer AI Plus, have their own terms, which you accept when
+        you install or sign up for each app. If those terms differ from these, the app's terms apply to
+        your use of that app. For NicerApp, see the
+        <a href="https://nicerapp.cloud/web/terms" target="_blank" rel="noopener noreferrer">NicerApp Terms of Service</a>.
+      </p>
+
+      <h2 id="using-the-site">Using this website</h2>
+      <p>You may use the site for lawful, personal and business purposes. You agree not to:</p>
+      <ul>
+        <li>break the law or anyone else's rights through the site;</li>
+        <li>try to gain unauthorised access to the site or the systems behind it;</li>
+        <li>interfere with the site, for example by overloading it or spreading malware;</li>
+        <li>copy large parts of the site, or scrape it, for commercial use without our permission.</li>
+      </ul>
+
+      <h2 id="intellectual-property">Intellectual property</h2>
+      <p>
+        The Nicle name and logo, the names NicerApp, Nicer Wave and Nicer AI Plus, and the text,
+        graphics and design of this site belong to Nicle or its licensors. You may share links to the
+        site and quote short passages with credit, but you may not use our names or logos in a way that
+        suggests we endorse you, without our written permission.
+      </p>
+
+      <h2 id="links">Links to other sites</h2>
+      <p>
+        The site links to other websites, such as app stores and our parent company's site. We are not
+        responsible for their content or practices, and their own terms apply.
+      </p>
+
+      <h2 id="disclaimer">Disclaimer</h2>
+      <p>
+        We work to keep the site accurate and available, but it is provided "as is". To the extent the
+        law allows, we make no promises that it will always be available, error-free or complete.
+        Images of our apps on this site are illustrations and may show sample data.
+      </p>
+
+      <h2 id="liability">Limitation of liability</h2>
+      <p>
+        To the extent the law allows, Nicle is not liable for any indirect or consequential loss
+        arising from your use of this website. Nothing in these terms limits any liability that cannot
+        be limited by law, or your rights as a consumer.
+      </p>
+
+      <h2 id="changes">Changes to these terms</h2>
+      <p>
+        We may update these terms from time to time. The "Last updated" date above shows when they
+        last changed. Continuing to use the site after a change means you accept the new terms.
+      </p>
+
+      <h2 id="contact">Contact us</h2>
+      <p>
+        Questions about these terms: <a href="mailto:we@nicleinc.com">we@nicleinc.com</a>. See also our
+        <a href="/privacy">Privacy Policy</a>.
+      </p>
+    </LegalDoc>
+  </main>
+  <Footer />
+</BaseLayout>

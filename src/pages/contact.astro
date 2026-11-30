@@ -6,12 +6,12 @@ import { productSeo } from '../data/productSeo';
 
 const contactEmail = 'we@nicleinc.com';
 const mailtoSupport = `mailto:${contactEmail}?subject=${encodeURIComponent('Help with a Nicle product')}`;
-const mailtoGeneral = `mailto:${contactEmail}?subject=${encodeURIComponent('Contact Nicle Inc')}`;
+const mailtoGeneral = `mailto:${contactEmail}?subject=${encodeURIComponent('Contact Nicle, Inc.')}`;
 
 const helpTopics = [
   {
     title: 'Product support',
-    text: 'Report bugs, ask how a feature works, or get help signing in across nicerwave, nicerapp, and nicer ai plus.',
+    text: 'Report bugs, ask how a feature works, or get help signing in across Nicer Wave, NicerApp, and Nicer AI Plus.',
   },
   {
     title: 'Account & access',
@@ -59,12 +59,12 @@ const responseNotes = [
 
 const faqs = [
   {
-    q: 'What is the best email for Nicle Inc?',
+    q: 'What is the best email for Nicle, Inc.?',
     a: `Use ${contactEmail} for product support, careers, partnerships, press, and general company inquiries.`,
   },
   {
     q: 'Can I get help with a specific product?',
-    a: 'Yes. Mention the product name in your subject line (for example, nicerapp or nicerwave) and include device, account handle if relevant, and steps to reproduce the issue.',
+    a: 'Yes. Mention the product name in your subject line (for example, NicerApp or Nicer Wave) and include device, account handle if relevant, and steps to reproduce the issue.',
   },
   {
     q: 'How do I apply for a role at Nicle?',
@@ -79,13 +79,13 @@ const faqs = [
 const contactSchema = {
   '@context': 'https://schema.org',
   '@type': 'ContactPage',
-  name: 'Contact Nicle Inc',
+  name: 'Contact Nicle, Inc.',
   url: 'https://nicleinc.com/contact',
   description:
-    'Contact Nicle Inc for product support, careers, partnerships, and company questions. Email we@nicleinc.com.',
+    'Contact Nicle, Inc. for product support, careers, partnerships, and company questions. Email we@nicleinc.com.',
   mainEntity: {
     '@type': 'Organization',
-    name: 'Nicle Inc',
+    name: 'Nicle, Inc.',
     email: contactEmail,
     url: 'https://nicleinc.com',
     parentOrganization: {
@@ -106,7 +106,7 @@ const productLinks = productSeo.map((p) => ({
 
 <BaseLayout
   title="Contact Us | Help Center & Careers at Nicle"
-  description="Contact Nicle Inc for product support, careers, and company questions. Email we@nicleinc.com — help with nicerwave, nicerapp, and nicer ai plus."
+  description="Contact Nicle, Inc. for product support, careers, and company questions. Email we@nicleinc.com — help with Nicer Wave, NicerApp, and Nicer AI Plus."
   activeNav="contact"
   image="/og-default.png"
   canonical="/contact"
@@ -230,7 +230,7 @@ const productLinks = productSeo.map((p) => ({
           <span class="sectionLabel">Careers at Nicle</span>
           <h2 class="sectionTitle">Build the future of human connection</h2>
           <p>
-            Nicle Inc is growing a connected stack across social, private messaging, and intelligent assistants.
+            Nicle, Inc. is growing a connected stack across social, private messaging, and intelligent assistants.
             We look for people who care about privacy, craft, and products people actually use.
           </p>
           <p>
@@ -260,11 +260,11 @@ const productLinks = productSeo.map((p) => ({
         <div class="regionsRow">
           <article>
             <strong>United States</strong>
-            <p>Nicle, Inc. is incorporated in Delaware.</p>
+            <p>Nicle, Inc. · 131 Continental Drive, Suite 305, Newark, New Castle County, Delaware 19713</p>
           </article>
           <article>
             <strong>Nigeria</strong>
-            <p>Nicle PLC is registered in Port Harcourt.</p>
+            <p>Nicle PLC · 1 Nicle Way, Port Harcourt 500101, Rivers, Nigeria</p>
           </article>
           <article>
             <strong>Ontario, Canada</strong>
@@ -288,7 +288,7 @@ const productLinks = productSeo.map((p) => ({
         <h2 class="sectionTitle">What to include in your email</h2>
         <ul>
           <li>Your name and the best way to reach you</li>
-          <li>The product involved (nicerwave, nicerapp, or nicer ai plus)</li>
+          <li>The product involved (Nicer Wave, NicerApp, or Nicer AI Plus)</li>
           <li>A clear description of the question, issue, or role you are interested in</li>
           <li>Screenshots, links, or steps to reproduce for support requests</li>
           <li>Résumé, portfolio, or LinkedIn for career applications</li>

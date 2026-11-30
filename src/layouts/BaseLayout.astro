@@ -24,7 +24,7 @@ const {
   type = defaultSeo.type,
   canonical,
   noindex = false,
-  keywords = 'Nicle Inc, nicerwave, nicerapp, nicer ai plus, AI software, social network, All Things Web Technology',
+  keywords = 'Nicle, Inc., Nicer Wave, NicerApp, Nicer AI Plus, AI software, social network, All Things Web Technology',
   jsonLd = [],
 } = Astro.props;
 
@@ -52,8 +52,8 @@ const structuredData = [
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
     <meta name="keywords" content={keywords} />
-    <meta name="author" content="Nicle Inc" />
-    <meta name="publisher" content="Nicle Inc" />
+    <meta name="author" content="Nicle, Inc." />
+    <meta name="publisher" content="Nicle, Inc." />
     <meta name="robots" content={noindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'} />
     <meta name="googlebot" content={noindex ? 'noindex, nofollow' : 'index, follow'} />
     <meta name="bingbot" content={noindex ? 'noindex, nofollow' : 'index, follow'} />

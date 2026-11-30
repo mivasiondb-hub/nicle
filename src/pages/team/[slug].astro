@@ -34,7 +34,7 @@ const otherLeaders = leadership.filter((l) => l.slug !== person.slug);
   image={person.photo || '/og-default.png'}
   imageAlt={`${person.name} - ${person.role}`}
   canonical={`/team/${person.slug}`}
-  keywords={`${person.name}, ${person.fullName || ''}, ${person.role}, Nicle Inc, All Things Web Technology, Knowledge Graph, founder, biography, tech leadership`}
+  keywords={`${person.name}, ${person.fullName || ''}, ${person.role}, Nicle, Inc., All Things Web Technology, Knowledge Graph, founder, biography, tech leadership`}
   jsonLd={jsonLd}
 >
   <Header active="team" />
@@ -318,7 +318,7 @@ const otherLeaders = leadership.filter((l) => l.slug !== person.slug);
             </div>
             <div class="kgSchemaItem">
               <span class="kgSchemaKey">Affiliated Subsidiary</span>
-              <span class="kgSchemaVal">Nicle Inc.</span>
+              <span class="kgSchemaVal">Nicle, Inc.</span>
             </div>
             {person.knowsAbout && (
               <div class="kgSchemaItem">
@@ -370,7 +370,7 @@ const otherLeaders = leadership.filter((l) => l.slug !== person.slug);
                   </div>
                   <div class="kgFactRow">
                     <dt>Organization</dt>
-                    <dd>Nicle Inc. &amp; All Things Web Technology Inc.</dd>
+                    <dd>Nicle, Inc. &amp; All Things Web Technology Inc.</dd>
                   </div>
                 </>
               )}

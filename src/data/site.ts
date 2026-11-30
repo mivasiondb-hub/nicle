@@ -1,7 +1,7 @@
 export const products = [
   {
     id: 'nicerwave',
-    name: 'nicerwave',
+    name: 'Nicer Wave',
     tagline: 'The social operating system',
     description:
       'The first highly customizable public creator platform, built to discover new talent and let every voice be heard, even creators with no followers. Miva AI helps you sell on Nicer Market, NicerWorth grows as you take part, and you can customize the whole look: move icons, rearrange things and change wallpapers.',
@@ -12,7 +12,7 @@ export const products = [
   },
   {
     id: 'nicerapp',
-    name: 'nicerapp',
+    name: 'NicerApp',
     tagline: 'AI voice messaging',
     description:
       'An AI-powered messaging and calling app that works even on 2G. Just say "Hey Nicer" to send messages, reply to chats and make calls without touching your phone. It understands Nigerian Pidgin, Igbo, Hausa, Yoruba, Zulu and many other languages, and responds only to your voice.',
@@ -23,10 +23,10 @@ export const products = [
   },
   {
     id: 'niceraiplus',
-    name: 'nicer ai plus',
+    name: 'Nicer AI Plus',
     tagline: 'Our own AI models and assistant',
     description:
-      'Nicle’s own AI assistant, built on the Nicer AI model family (Miva 2.5, Miva 3.5 Flash, Miva 4.5, Divi 1B and HC Ultra 1). Chat, talk by voice, write code, analyze documents, create images and music, or get a life coach and creative partner, inside nicerapp and nicerwave.',
+      'Nicle’s own AI assistant, built on the Nicer AI model family (Miva 2.5, Miva 3.5 Flash, Miva 4.5, Divi 1B and HC Ultra 1). Chat, talk by voice, write code, analyze documents, create images and music, or get a life coach and creative partner, inside NicerApp and Nicer Wave.',
     features: ['Chat and voice', 'Code generation', 'Document and file analysis', 'Image creation and photo editing', 'Music creation', 'Life coach, mood tracker and dream interpreter'],
     accent: '#7c5cfc',
     gradient: 'linear-gradient(145deg, #1a0f3d 0%, #7c5cfc 40%, #5b7cfa 100%)',
@@ -44,31 +44,24 @@ export const newsItems = [
   },
   {
     date: '2026',
-    title: 'nicer ai plus expands multimodal intelligence',
+    title: 'Nicer AI Plus expands multimodal intelligence',
     excerpt:
-      'Our advanced assistant now ships stronger code generation, document creation, summarization, and image generation for creators and teams worldwide.',
+      'Our assistant, built on the Nicer AI models, now handles code, document creation, summarization and image generation, inside NicerApp and Nicer Wave.',
     category: 'AI',
   },
   {
-    date: '2026',
-    title: 'nicerapp doubles down on encryption without compromise',
+    date: 'November 2026',
+    title: 'Nicer Wave arrives on Google Play',
     excerpt:
-      'A new transparency report and architecture update reinforce our promise: no backdoors, no hidden access, full ownership of conversations.',
-    category: 'Security',
-  },
-  {
-    date: '2026',
-    title: 'Nicle Inc founded under All Things Web Technology Inc.',
-    excerpt:
-      'Mr. Highness HC and Mr. Justice Friday establish Nicle Inc in May 2026 as a subsidiary of All Things Web Technology Inc., founded July 5, 2019 by Mr. Highness HC.',
-    category: 'Company',
+      'Nicer Wave is now available on Android through Google Play, alongside the App Store for iPhone and iPad.',
+    category: 'Product',
   },
 ];
 
 export const values = [
   {
     title: 'Privacy by design',
-    text: 'End to end encryption, transparent systems, and zero backdoors. Users own their conversations and communities.',
+    text: 'End to end encryption and transparent systems. Users own their conversations and communities.',
   },
   {
     title: 'Human connection',

@@ -1,0 +1,167 @@
+---
+// Shared layout for the Privacy Policy and Terms of Service: a readable single column with a
+// table of contents on wide screens.
+interface Props {
+  title: string;
+  updated: string;
+  sections: { id: string; title: string }[];
+}
+
+const { title, updated, sections } = Astro.props;
+---
+
+<section class="legalSection">
+  <div class="legalInner">
+    <header class="legalHead">
+      <span class="sectionLabel">Legal</span>
+      <h1 class="legalTitle">{title}</h1>
+      <p class="legalUpdated">Last updated: {updated}</p>
+    </header>
+
+    <div class="legalBody">
+      <nav class="legalToc" aria-label="On this page">
+        <span class="tocLabel">On this page</span>
+        <ol>
+          {sections.map((s) => (
+            <li><a href={`#${s.id}`}>{s.title}</a></li>
+          ))}
+        </ol>
+      </nav>
+
+      <article class="legalProse">
+        <slot />
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+  .legalSection {
+    padding: calc(var(--headerHeight) + 3.5rem) 1.5rem 5rem;
+  }
+
+  .legalInner {
+    max-width: 1080px;
+    margin: 0 auto;
+  }
+
+  .legalHead {
+    max-width: 720px;
+    margin-bottom: 2.5rem;
+  }
+
+  .legalTitle {
+    font-size: clamp(2rem, 5vw, 3rem);
+    margin-bottom: 0.5rem;
+  }
+
+  .legalUpdated {
+    color: var(--colorTextMuted);
+    font-size: 0.9rem;
+  }
+
+  .legalBody {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 3rem;
+    align-items: start;
+  }
+
+  .legalToc {
+    position: sticky;
+    top: calc(var(--headerHeight) + 1.5rem);
+    padding: 1.1rem 1.2rem;
+    border: 1px solid var(--colorBorder);
+    border-radius: var(--radiusMd);
+    background: var(--colorCard);
+  }
+
+  .tocLabel {
+    display: block;
+    margin-bottom: 0.6rem;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--colorTextMuted);
+  }
+
+  .legalToc ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.45rem;
+    counter-reset: toc;
+  }
+
+  .legalToc a {
+    font-size: 0.86rem;
+    color: var(--colorText);
+  }
+
+  .legalToc a:hover {
+    color: var(--colorInk);
+  }
+
+  .legalProse {
+    max-width: 720px;
+    color: var(--colorText);
+    line-height: 1.75;
+  }
+
+  .legalProse :global(h2) {
+    font-size: 1.35rem;
+    margin: 2.4rem 0 0.75rem;
+    scroll-margin-top: calc(var(--headerHeight) + 1.5rem);
+  }
+
+  .legalProse :global(h2:first-child) {
+    margin-top: 0;
+  }
+
+  .legalProse :global(p),
+  .legalProse :global(ul) {
+    margin-bottom: 1rem;
+  }
+
+  .legalProse :global(ul) {
+    padding-left: 1.25rem;
+    display: grid;
+    gap: 0.4rem;
+  }
+
+  .legalProse :global(a) {
+    color: var(--colorInk);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .legalProse :global(strong) {
+    color: var(--colorInk);
+  }
+
+  .legalProse :global(.legalNote) {
+    padding: 1rem 1.2rem;
+    border-radius: var(--radiusMd);
+    border: 1px solid var(--colorBorder);
+    background: var(--colorCard);
+  }
+
+  @media (max-width: 860px) {
+    .legalBody {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1.5rem;
+    }
+
+    .legalToc {
+      position: static;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .legalSection {
+      padding: calc(var(--headerHeight) + 2rem) 1rem 4rem;
+    }
+  }
+</style>

@@ -49,15 +49,15 @@ export const leadership: LeadershipPerson[] = [
     initials: 'HC',
     name: 'Mr. Highness HC',
     fullName: 'Highness Chinedu Hc',
-    role: 'Founder & Chief Executive Officer · All Things Web Technology Inc. & Nicle Inc.',
+    role: 'Founder & Chief Executive Officer · Nicle, Inc. & All Things Web Technology Inc.',
     headline: 'Pioneering AI Architect, Technology Entrepreneur, and Founder of the Nicer Ecosystem',
     shortBio:
-      'Founder and CEO of All Things Web Technology Inc. (2019) and Nicle Inc. (2026). Visionary full-stack developer who began coding at 14, creating next-generation AI platforms, The Nicer City virtual metropolis, and the Nicer Ecosystem.',
+      'Founder and CEO of All Things Web Technology Inc. (2019) and Nicle, Inc. (2026). Visionary full-stack developer who began coding at 14, creating next-generation AI platforms, The Nicer City virtual metropolis, and the Nicer Ecosystem.',
     bio: [
       'Mr. Highness Chinedu Hc is a visionary entrepreneur, software engineer, and creative artist who has revolutionized the intersection of technology and entertainment. Born on July 5, 1999, he has established himself as a pioneering force in the digital landscape through innovative platforms and creative ventures.',
       'As a multi-talented individual, Chinedu seamlessly blends his technical expertise in software development and web engineering with his artistic passion in music, film, and entertainment. This unique combination has enabled him to create groundbreaking platforms that merge cutting-edge technology with human creativity and connection.',
       'His entrepreneurial journey began with the founding of All Things Web Technology Inc. on July 5, 2019, marking the start of a technological empire that would go on to create some of the most innovative AI-powered platforms and digital experiences in the industry.',
-      'In May 2026, he co-founded Nicle Inc. alongside Mr. Justice Friday to focus exclusively on proprietary AI models, encrypted communications, and intelligent social platforms under the Nicer Ecosystem.',
+      'He co-founded Nicle alongside Mr. Justice Friday to focus on proprietary AI models, voice messaging and intelligent social platforms under the Nicer Ecosystem. Nicle, Inc. was incorporated in Delaware in November 2026.',
     ],
     tags: ['Entrepreneur', 'Software engineer', 'Music & film', 'AI innovation', 'Founder & CEO'],
     featured: true,
@@ -89,8 +89,8 @@ export const leadership: LeadershipPerson[] = [
     keyFacts: [
       { label: 'Full Name', value: 'Highness Chinedu Hc' },
       { label: 'Date of Birth', value: 'July 5, 1999' },
-      { label: 'Known For', value: 'Founding Nicle Inc, All Things Web Technology Inc, The Nicer City' },
-      { label: 'Current Role', value: 'Founder & CEO (Nicle Inc & All Things Web Technology Inc)' },
+      { label: 'Known For', value: 'Founding Nicle, Inc., All Things Web Technology Inc, The Nicer City' },
+      { label: 'Current Role', value: 'Founder & CEO (Nicle, Inc. & All Things Web Technology Inc)' },
       { label: 'Coding Since', value: 'Age 14 (Self-taught full-stack engineer)' },
       { label: 'Headquarters', value: 'Port Harcourt, Nigeria & Ontario, Canada' },
       { label: 'Parent Enterprise', value: 'All Things Web Technology Inc. (Founded July 5, 2019)' },
@@ -103,9 +103,9 @@ export const leadership: LeadershipPerson[] = [
         detail: 'Leading technology parent company specializing in web development, AI solutions, distributed infrastructure, and digital innovation.',
       },
       {
-        name: 'Nicle Inc.',
+        name: 'Nicle, Inc.',
         title: 'Founder & CEO',
-        founded: 'May 2026',
+        founded: 'November 17, 2026 (Delaware)',
         detail: 'Wholly owned AI subsidiary building proprietary neural models, encrypted messaging, and social computing platforms for the Nicer Ecosystem. Incorporated in Delaware on November 17, 2026, with him as its director and secretary.',
       },
       {
@@ -121,21 +121,13 @@ export const leadership: LeadershipPerson[] = [
         detail: 'Film and visual media production company creating cinematic narratives and pioneering digital entertainment experiences.',
       },
     ],
-    platforms: [
-      'PlantSeer',
-      'Lyrics AI',
-      'Nicer Doctor',
-      'Nicer AI Plus',
-      'MeetNicer',
-      'LoverNice',
-    ],
+    platforms: ['NicerApp', 'Nicer Wave', 'Nicer AI Plus'],
     cityNote:
       'In a groundbreaking achievement, Chinedu created The Nicer City — a comprehensive digital metropolis where AI characters and autonomous beings live, interact, and thrive. This innovative virtual world represents the frontier of digital communities, synthetic life simulation, and interactive AI.',
     cityNetwork:
       'Building upon the success of The Nicer City, Chinedu established the Nicer City Networks in 2020, creating an interconnected ecosystem that bridges the digital and physical worlds through advanced networking technologies and AI integration.',
     characters: [
       'Miva',
-      'Mivasion',
       'Piva',
       'Mellah',
       'Dellah',
@@ -146,23 +138,23 @@ export const leadership: LeadershipPerson[] = [
     music: ['Singer & Songwriter', 'Record Producer', 'Sound Engineering', 'Music Industry Innovation', 'Artist Development'],
     film: ['Actor & Performer', 'Film Director', 'Executive Content Creator', 'Visual Storytelling', 'Cinematography'],
     legacy:
-      "Mr. Highness Chinedu Hc continues to push the boundaries of what's possible at the intersection of technology, creativity, and human connection. Through his visionary leadership at All Things Web Technology Inc. and Nicle Inc., he is building a future where AI, entertainment, and human experience seamlessly converge to create extraordinary digital experiences that enhance and enrich lives around the world.",
+      "Mr. Highness Chinedu Hc continues to push the boundaries of what's possible at the intersection of technology, creativity, and human connection. Through his visionary leadership at All Things Web Technology Inc. and Nicle, Inc., he is building a future where AI, entertainment, and human experience seamlessly converge to create extraordinary digital experiences that enhance and enrich lives around the world.",
   },
   {
     slug: 'justice-friday',
     initials: 'JF',
     name: 'Mr. Justice Friday',
     fullName: 'Justice Friday',
-    role: 'Co-Founder, Manager & Software Engineer · All Things Web Technology Inc. & Nicle Inc.',
-    headline: 'Technology Executive, Co-Founder of Nicle Inc, and Systems Architect',
+    role: 'Co-Founder, Manager & Software Engineer · Nicle, Inc. & All Things Web Technology Inc.',
+    headline: 'Technology Executive, Co-Founder of Nicle, Inc., and Systems Architect',
     shortBio:
-      'Co-Founder of Nicle Inc. and Manager of All Things Web Technology Inc. Bridges executive judgment with engineering depth, overseeing technical strategy, scalable systems, and operational growth.',
+      'Co-Founder of Nicle, Inc. and Manager of All Things Web Technology Inc. Bridges executive judgment with engineering depth, overseeing technical strategy, scalable systems, and operational growth.',
     bio: [
-      'Mr. Justice Friday is a technology executive, entrepreneur, and software engineer who serves as Co-Founder of Nicle Inc. and Manager of All Things Web Technology Inc. Alongside Mr. Highness HC, he co-founded Nicle Inc. in May 2026, helping establish the company’s vision as a subsidiary dedicated to intelligent software, advanced AI systems, and the Nicer Ecosystem.',
+      'Mr. Justice Friday is a technology executive, entrepreneur, and software engineer who serves as Co-Founder of Nicle, Inc. and Manager of All Things Web Technology Inc. Alongside Mr. Highness HC, he co-founded Nicle, helping establish the company’s vision as a subsidiary dedicated to intelligent software, advanced AI systems, and the Nicer Ecosystem.',
       'Appointed Manager of All Things Web Technology Inc. on July 5, 2021, he has been instrumental in strengthening operational excellence, guiding technical execution, and supporting sustained organizational growth. His leadership spans software development, web engineering, AI systems, and business management — enabling him to connect strategic direction with hands-on product delivery.',
       'Born on October 7, Mr. Justice Friday has built a reputation as a multidisciplinary professional whose strength lies in bridging executive judgment with engineering depth. As Co-Founder, he works closely with the CEO on product architecture, technical strategy, and the long-term roadmap for Nicle’s expanding portfolio.',
       'In his managerial capacity, he has fostered a culture of collaboration, efficiency, and continuous improvement. His approach emphasizes scalable system design, performance-driven execution, and thoughtful process leadership — contributing to the successful delivery of major initiatives across both organizations.',
-      'An entrepreneur at heart, Mr. Justice Friday remains focused on building sustainable digital solutions and advancing technology-driven enterprises. Recognized for his dedication, adaptability, and strategic mindset, he continues to shape the vision and success of All Things Web Technology Inc. and Nicle Inc., advancing software, web technologies, and artificial intelligence with purpose and precision.',
+      'An entrepreneur at heart, Mr. Justice Friday remains focused on building sustainable digital solutions and advancing technology-driven enterprises. Recognized for his dedication, adaptability, and strategic mindset, he continues to shape the vision and success of All Things Web Technology Inc. and Nicle, Inc., advancing software, web technologies, and artificial intelligence with purpose and precision.',
     ],
     tags: ['Co-founder', 'Software engineering', 'AI & operations', 'Systems architect'],
     featured: false,
@@ -193,10 +185,10 @@ export const leadership: LeadershipPerson[] = [
     keyFacts: [
       { label: 'Full Name', value: 'Mr. Justice Friday' },
       { label: 'Date of Birth', value: 'October 7' },
-      { label: 'Key Roles', value: 'Co-Founder (Nicle Inc), Manager (All Things Web Technology Inc)' },
-      { label: 'Executive Tenure', value: 'Manager since July 5, 2021; Co-Founder since May 2026' },
+      { label: 'Key Roles', value: 'Co-Founder (Nicle, Inc.), Manager (All Things Web Technology Inc)' },
+      { label: 'Executive Tenure', value: 'Manager since July 5, 2021; Co-Founder of Nicle, Inc. (incorporated in Delaware, November 2026)' },
       { label: 'Expertise', value: 'Full-Stack Engineering, Operations, Systems Scalability' },
-      { label: 'Organizations', value: 'All Things Web Technology Inc. & Nicle Inc.' },
+      { label: 'Organizations', value: 'All Things Web Technology Inc. & Nicle, Inc.' },
     ],
     responsibilities: [
       'Oversee daily operations and technical team coordination',
@@ -210,7 +202,7 @@ export const leadership: LeadershipPerson[] = [
     ],
     achievements: [
       'Successfully managed cross-functional engineering teams since 2021',
-      'Co-founded Nicle Inc. to pioneer the Nicer Ecosystem in 2026',
+      'Co-founded Nicle, Inc., incorporated in Delaware in November 2026',
       'Implemented efficient operational and delivery processes company-wide',
       'Led strategic planning and scalable system deployments',
       'Maintained consistent 99.9%+ performance and reliability across major products',
@@ -228,10 +220,10 @@ export const leadership: LeadershipPerson[] = [
     initials: 'KG',
     name: 'Mrs. Kiowa Assing George',
     fullName: 'Kiowa George Assing',
-    role: 'Chief Financial Officer · All Things Web Technology Inc. & Nicle Inc.',
+    role: 'Chief Financial Officer · Nicle, Inc. & All Things Web Technology Inc.',
     headline: 'Chief Financial Officer & Strategic Fiscal Architect',
     shortBio:
-      'Chief Financial Officer overseeing financial strategy, capital allocation, corporate governance, and sustainable fiscal growth across All Things Web Technology Inc. and Nicle Inc.',
+      'Chief Financial Officer overseeing financial strategy, capital allocation, corporate governance, and sustainable fiscal growth across All Things Web Technology Inc. and Nicle, Inc.',
     bio: [
       "Kiowa George Assing, professionally known as Mrs Kiowa George, serves as the Chief Financial Officer (CFO) of All Things Web Technology Inc. She was appointed to this critical leadership position on January 21, 2022, bringing her extensive financial expertise to guide the company's fiscal strategy and operations.",
       "As CFO, Mrs Kiowa George has been instrumental in establishing robust financial frameworks that support the company's rapid growth in the technology sector. Her strategic approach to financial management has enabled All Things Web Technology to maintain strong financial health while pursuing ambitious expansion goals.",
@@ -251,7 +243,7 @@ export const leadership: LeadershipPerson[] = [
       { label: 'Role', value: 'Chief Financial Officer (CFO)' },
       { label: 'Appointed Date', value: 'January 21, 2022' },
       { label: 'Expertise', value: 'Corporate Finance, Fiscal Operations & Governance' },
-      { label: 'Companies', value: 'All Things Web Technology Inc. & Nicle Inc.' },
+      { label: 'Companies', value: 'All Things Web Technology Inc. & Nicle, Inc.' },
     ],
     responsibilities: [
       'Oversee all financial operations, auditing, and corporate reporting',
@@ -271,7 +263,7 @@ export const leadership: LeadershipPerson[] = [
       'Led strategic financial planning across rapid company expansion phases',
       'Optimized budget allocation and reduced operational overhead by 22%',
       'Established high-standard financial compliance procedures across jurisdictions',
-      'Supported Nicle Inc. inception and subsidiary launch through sound fiscal backing',
+      'Supported Nicle, Inc. inception and subsidiary launch through sound fiscal backing',
     ],
   },
   {
@@ -279,7 +271,7 @@ export const leadership: LeadershipPerson[] = [
     initials: 'DA',
     name: 'Divine Amadi',
     fullName: 'Divine Amadi',
-    role: 'Project Manager & Software Engineer · All Things Web Technology Inc. & Nicle Inc.',
+    role: 'Project Manager & Software Engineer · Nicle, Inc. & All Things Web Technology Inc.',
     headline: 'Project Management Leader, Agile Strategist & Software Engineer',
     shortBio:
       'Project Manager & Software Engineer driving agile execution, technical delivery, cross-functional alignment, and product quality across both technology organizations.',
@@ -302,7 +294,7 @@ export const leadership: LeadershipPerson[] = [
       { label: 'Role', value: 'Project Manager & Software Engineer' },
       { label: 'Appointed Date', value: 'November 21, 2023' },
       { label: 'Expertise', value: 'Technical Project Delivery, Agile Systems, Software Engineering' },
-      { label: 'Organizations', value: 'All Things Web Technology Inc. & Nicle Inc.' },
+      { label: 'Organizations', value: 'All Things Web Technology Inc. & Nicle, Inc.' },
     ],
     responsibilities: [
       'Plan, execute, and deliver complex technology projects on schedule and budget',
@@ -321,7 +313,7 @@ export const leadership: LeadershipPerson[] = [
       'Implemented agile delivery frameworks improving turnaround by 30%',
       'Led cross-functional teams to deliver mission-critical software on time',
       'Established transparent project tracking, dashboarding, and KPI systems',
-      'Coordinated smooth launches for nicer ai plus and nicerapp updates',
+      'Coordinated smooth launches for Nicer AI Plus and NicerApp updates',
     ],
   },
   {
@@ -329,14 +321,14 @@ export const leadership: LeadershipPerson[] = [
     initials: 'CN',
     name: 'Confidence G. Nwigwe Oluebubechi',
     fullName: 'Confidence G. Nwigwe Oluebubechi',
-    role: 'Head of Marketing · Nicle Inc.',
+    role: 'Head of Marketing · Nicle, Inc.',
     headline: 'Head of Marketing, Brand Strategist & Growth Lead',
     shortBio:
-      'Head of Marketing at Nicle Inc., leading brand strategy, product marketing, communications, and user growth for nicerwave, nicerapp, and nicer ai plus.',
+      'Head of Marketing at Nicle, Inc., leading brand strategy, product marketing, communications, and user growth for Nicer Wave, NicerApp, and Nicer AI Plus.',
     bio: [
-      'Confidence G. Nwigwe Oluebubechi serves as the Head of Marketing at Nicle Inc., where she leads how the company and its products are presented to the world. She is responsible for brand strategy, product marketing, communications, and growth across the Nicer Ecosystem.',
-      'In her role, she shapes how nicerwave, nicerapp, and nicer ai plus are introduced to new users, guiding product launches, campaigns, social media, and partnerships. She works closely with product and engineering teams so that every message reflects what the products actually do and the values behind them.',
-      'With a focus on clear storytelling and genuine community building, she helps Nicle Inc. reach people who care about private, secure communication and intelligent software, growing awareness of the Nicer Ecosystem in Nigeria and around the world.',
+      'Confidence G. Nwigwe Oluebubechi serves as the Head of Marketing at Nicle, Inc., where she leads how the company and its products are presented to the world. She is responsible for brand strategy, product marketing, communications, and growth across the Nicer Ecosystem.',
+      'In her role, she shapes how Nicer Wave, NicerApp, and Nicer AI Plus are introduced to new users, guiding product launches, campaigns, social media, and partnerships. She works closely with product and engineering teams so that every message reflects what the products actually do and the values behind them.',
+      'With a focus on clear storytelling and genuine community building, she helps Nicle, Inc. reach people who care about private, secure communication and intelligent software, growing awareness of the Nicer Ecosystem in Nigeria and around the world.',
     ],
     tags: ['Brand strategy', 'Product marketing', 'Communications', 'Growth'],
     featured: false,
@@ -351,11 +343,11 @@ export const leadership: LeadershipPerson[] = [
       { label: 'Full Name', value: 'Confidence G. Nwigwe Oluebubechi' },
       { label: 'Role', value: 'Head of Marketing' },
       { label: 'Expertise', value: 'Brand Strategy, Product Marketing, Communications' },
-      { label: 'Organization', value: 'Nicle Inc.' },
+      { label: 'Organization', value: 'Nicle, Inc.' },
     ],
     responsibilities: [
-      'Lead brand strategy and keep the Nicle Inc. identity consistent across every channel',
-      'Plan and run marketing for nicerwave, nicerapp, and nicer ai plus',
+      'Lead brand strategy and keep the Nicle, Inc. identity consistent across every channel',
+      'Plan and run marketing for Nicer Wave, NicerApp, and Nicer AI Plus',
       'Direct product launch campaigns and app store presence',
       'Manage social media, content, and community engagement',
       'Oversee press, public relations, and partnership communications',
@@ -390,7 +382,7 @@ export function buildLeaderKnowledgeGraphJsonLd(person: LeadershipPerson, siteUr
     worksFor: [
       {
         '@type': 'Organization',
-        name: 'Nicle Inc.',
+        name: 'Nicle, Inc.',
         url: siteUrl,
       },
       {
@@ -441,7 +433,7 @@ export function buildLeaderKnowledgeGraphJsonLd(person: LeadershipPerson, siteUr
     name: `${person.name} - Biography & Executive Profile`,
     isPartOf: {
       '@type': 'WebSite',
-      name: 'Nicle Inc',
+      name: 'Nicle, Inc.',
       url: siteUrl,
     },
     about: { '@id': `${profileUrl}#person` },

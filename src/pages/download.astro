@@ -1,0 +1,245 @@
+---
+import { Image } from 'astro:assets';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import PageHero from '../components/PageHero.astro';
+import Footer from '../components/Footer.astro';
+import nicerappLogo from '../assets/images/nicerapp-fit.jpeg';
+import nicerwaveLogo from '../assets/images/nicerwave-fit.jpeg';
+import nicerAiLogo from '../assets/images/nicer-ai-plus-fit.jpeg';
+
+const icons = {
+  apple: 'M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.62-.75 1.04-1.8 1.01-2.87-1 .04-2.17.67-2.86 1.47-.57.65-1.07 1.72-.94 2.76 1.12.09 2.18-.61 2.79-1.36z',
+  play: 'M3.61 1.81 13.79 12 3.61 22.19a2 2 0 0 1-.61-.93V2.74c.16-.36.38-.68.61-.93zm11.6 11.61 2.25 2.25-11.45 6.47 9.2-8.72zm2.25-2.25-2.25 2.25-9.2-8.72 11.45 6.47zm1.42 1.42 2.84 1.6c.78.44.78 1.16 0 1.6l-2.84 1.6-2.03-2.4 2.03-2.4z',
+  windows: 'M3 5.48 10.36 4.5v7.06H3zm8.26-1.1L21 3v8.56h-9.74zM3 12.44h7.36v7.08L3 18.52zm8.26 0H21V21l-9.74-1.36z',
+};
+
+const apps = [
+  {
+    name: 'NicerApp',
+    tagline: 'AI voice messaging',
+    text: 'Say “Hey Nicer” to message and call hands-free, even on 2G and in your own language.',
+    logo: nicerappLogo,
+    page: '/nicerapp',
+    links: [
+      { href: 'https://apps.apple.com/app/id6794080010', small: 'Download on the', big: 'App Store', icon: icons.apple },
+      { href: 'https://play.google.com/store/apps/details?id=com.nicerapps.nicle', small: 'Get it on', big: 'Google Play', icon: icons.play },
+      { href: 'https://nicerapp.cloud/', small: 'Use on', big: 'Windows & web', icon: icons.windows },
+    ],
+  },
+  {
+    name: 'Nicer Wave',
+    tagline: 'The social operating system',
+    text: 'A creator platform where every voice is heard, even with no followers.',
+    logo: nicerwaveLogo,
+    page: '/nicerwave',
+    links: [
+      { href: 'https://apps.apple.com/app/id6818673106', small: 'Download on the', big: 'App Store', icon: icons.apple },
+      { href: 'https://play.google.com/store/apps/details?id=com.nicerbook.nicle', small: 'Get it on', big: 'Google Play', icon: icons.play },
+    ],
+  },
+  {
+    name: 'Nicer AI Plus',
+    tagline: 'Our own AI assistant',
+    text: 'Built on the Nicer AI models and included inside NicerApp and Nicer Wave, so there is nothing extra to install.',
+    logo: nicerAiLogo,
+    page: '/nicer-ai-plus',
+    links: [],
+  },
+];
+---
+
+<BaseLayout
+  title="Get started | Download NicerApp and Nicer Wave"
+  description="Download NicerApp and Nicer Wave from the App Store and Google Play, or use NicerApp on Windows and the web. Nicer AI Plus is built into both apps."
+  canonical="/download"
+>
+  <Header />
+  <main>
+    <PageHero
+      label="Get started"
+      title='Get the <span class="accent">Nicer apps</span>'
+      subtitle="Free to download on iPhone and Android. NicerApp also works on Windows and in any web browser."
+    />
+
+    <section class="dlSection">
+      <div class="dlGrid">
+        {apps.map((app, i) => (
+          <article class="dlCard" data-scroll-reveal style={`--revealDelay: ${i * 0.08}s`}>
+            <div class="dlHead">
+              <Image src={app.logo} alt="" width={128} height={128} widths={[64, 128]} sizes="64px" formats={['avif', 'webp']} quality={80} class="dlLogo" />
+              <div>
+                <h2 class="dlName">{app.name}</h2>
+                <span class="dlTag">{app.tagline}</span>
+              </div>
+            </div>
+            <p class="dlText">{app.text}</p>
+
+            {app.links.length > 0 ? (
+              <div class="dlStores">
+                {app.links.map((l) => (
+                  <a href={l.href} class="dlStore" target="_blank" rel="noopener noreferrer" aria-label={`${l.small} ${l.big}: ${app.name}`}>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d={l.icon} /></svg>
+                    <span class="dlStoreText">
+                      <span class="dlSmall">{l.small}</span>
+                      <span class="dlBig">{l.big}</span>
+                    </span>
+                  </a>
+                ))}
+              </div>
+            ) : (
+              <p class="dlIncluded">Included in NicerApp and Nicer Wave</p>
+            )}
+
+            <a href={app.page} class="dlMore">Learn more about {app.name} →</a>
+          </article>
+        ))}
+      </div>
+
+      <p class="dlHelp">
+        Need help getting set up? Visit the <a href="/help">Help Center</a> or email
+        <a href="mailto:we@nicleinc.com">we@nicleinc.com</a>.
+      </p>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>
+
+<style>
+  .dlSection {
+    padding: 1rem 1.5rem 5rem;
+  }
+
+  .dlGrid {
+    max-width: 1180px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  .dlCard {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.6rem;
+    border-radius: var(--radiusLg);
+    border: 1px solid var(--colorBorder);
+    background: var(--colorCard);
+  }
+
+  .dlHead {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+  }
+
+  .dlLogo {
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+    flex: none;
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.1);
+  }
+
+  .dlName {
+    font-size: 1.3rem;
+    margin: 0;
+  }
+
+  .dlTag {
+    font-size: 0.82rem;
+    color: var(--colorTextMuted);
+  }
+
+  .dlText {
+    color: var(--colorText);
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  .dlStores {
+    display: grid;
+    gap: 0.6rem;
+  }
+
+  .dlStore {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.65rem 1rem;
+    border-radius: 14px;
+    color: var(--colorInk);
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    transition: background 0.25s ease, border-color 0.25s ease, transform 0.3s var(--easeOutExpo);
+  }
+
+  .dlStore:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.3);
+    transform: translateY(-2px);
+  }
+
+  .dlStoreText {
+    display: grid;
+    line-height: 1.15;
+  }
+
+  .dlSmall {
+    font-size: 0.72rem;
+    color: var(--colorTextMuted);
+  }
+
+  .dlBig {
+    font-size: 1rem;
+    font-weight: 700;
+  }
+
+  .dlIncluded {
+    padding: 0.8rem 1rem;
+    border-radius: 14px;
+    border: 1px dashed rgba(255, 255, 255, 0.18);
+    color: var(--colorText);
+    font-size: 0.9rem;
+  }
+
+  .dlMore {
+    margin-top: auto;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--colorInk);
+  }
+
+  .dlMore:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .dlHelp {
+    max-width: 1180px;
+    margin: 2rem auto 0;
+    text-align: center;
+    color: var(--colorTextMuted);
+    font-size: 0.92rem;
+  }
+
+  .dlHelp a {
+    color: var(--colorInk);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  @media (max-width: 960px) {
+    .dlGrid {
+      grid-template-columns: minmax(0, 1fr);
+      max-width: 560px;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .dlSection {
+      padding: 0.5rem 1rem 4rem;
+    }
+  }
+</style>

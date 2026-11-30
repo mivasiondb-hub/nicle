@@ -20,7 +20,7 @@ export interface HelpProduct {
 export const helpProducts: HelpProduct[] = [
   {
     id: 'nicerwave',
-    name: 'nicerwave',
+    name: 'Nicer Wave',
     tagline: 'The social operating system',
     logoKey: 'nicerwave',
     accent: '#3aa0ff',
@@ -29,17 +29,17 @@ export const helpProducts: HelpProduct[] = [
       {
         id: 'create-account',
         category: 'Getting Started',
-        title: 'How to create a nicerwave account',
+        title: 'How to create a Nicer Wave account',
         description: 'Complete registration walkthrough on iPhone, iPad and Android with initial profile setup.',
         steps: [
-          'Download nicerwave free from the App Store on iPhone or iPad, or from Google Play on Android.',
+          'Download Nicer Wave free from the App Store on iPhone or iPad, or from Google Play on Android.',
           'Click or tap "Sign Up" and provide your mobile number, email, or Nicer number to register.',
           'Verify your account via the one-time code sent to your phone or inbox.',
           'Choose your unique @username, upload a profile photo, and add your bio.',
           'Set up your two-step PIN under Account Settings for enhanced protection.'
         ],
         tips: [
-          'Already have a Nicer number from nicerapp? You can use it to sign in to nicerwave instantly.',
+          'Already have a Nicer number from NicerApp? You can use it to sign in to Nicer Wave instantly.',
           'You don’t need followers to be heard: post your first Vin or photo and new people can discover you.',
           'You can update your display name and profile picture at any time in Settings.'
         ]
@@ -47,10 +47,10 @@ export const helpProducts: HelpProduct[] = [
       {
         id: 'delete-account',
         category: 'Account & Privacy',
-        title: 'How to delete or deactivate your nicerwave account',
+        title: 'How to delete or deactivate your Nicer Wave account',
         description: 'Understand the difference between temporary deactivation and permanent account deletion.',
         steps: [
-          'Open nicerwave and tap your profile avatar.',
+          'Open Nicer Wave and tap your profile avatar.',
           'Go to Settings > Account & Security.',
           'Scroll down to "Deactivate or Delete Account".',
           'Choose "Deactivate" to pause your profile or "Delete" to permanently remove all data.',
@@ -81,16 +81,16 @@ export const helpProducts: HelpProduct[] = [
       {
         id: 'nicer-ai-plus-in-chat',
         category: 'AI Assistant',
-        title: 'Using Nicer AI Plus inside nicerwave chats',
+        title: 'Using Nicer AI Plus inside Nicer Wave chats',
         description: 'How to write, generate images, translate, and export documents directly inside your conversations.',
         steps: [
-          'Open any chat or group conversation in nicerwave.',
+          'Open any chat or group conversation in Nicer Wave.',
           'Tap the Nicer AI Plus icon or type @ai to summon the assistant.',
           'Ask questions, request draft text, or ask for image generation.',
           'Request document generation to export research or notes as PDF or Word documents directly.'
         ],
         tips: [
-          'Nicer AI Plus is free to start for all nicerwave users.',
+          'Nicer AI Plus is free to start for all Nicer Wave users.',
           'You can generate multilingual translations instantly inside international group chats.'
         ]
       },
@@ -106,15 +106,15 @@ export const helpProducts: HelpProduct[] = [
           'Visit the Safety Center in Settings to review your blocked profiles and active sessions.'
         ],
         tips: [
-          'nicerwave runs pre-feed automated content screening to block explicit material.',
-          'External links opened in nicerwave pass through an automatic safety check to warn against phishing.'
+          'Nicer Wave runs pre-feed automated content screening to block explicit material.',
+          'External links opened in Nicer Wave pass through an automatic safety check to warn against phishing.'
         ]
       }
     ]
   },
   {
     id: 'nicerapp',
-    name: 'nicerapp',
+    name: 'NicerApp',
     tagline: 'AI voice messaging',
     logoKey: 'nicerapp',
     accent: '#ED3542',
@@ -123,17 +123,17 @@ export const helpProducts: HelpProduct[] = [
       {
         id: 'setup-encryption',
         category: 'Security & Safety',
-        title: 'How end-to-end encryption works in nicerapp',
-        description: 'Understand nicerapp’s security model, cryptographic keys, and safety numbers.',
+        title: 'How end-to-end encryption works in NicerApp',
+        description: 'Understand NicerApp’s security model, cryptographic keys, and safety numbers.',
         steps: [
-          'Every message, photo, and voice memo sent via nicerapp is encrypted on your local device prior to transmission.',
+          'Every message, photo, and voice memo sent via NicerApp is encrypted on your local device prior to transmission.',
           'The payload travels through Nicle servers in a fully sealed state, preventing server administrators from reading it.',
           'The recipient device decrypts the payload locally using their matching unique private security key.',
           'To verify active encryption keys, open a contact\'s details page, tap "Verify Safety Numbers", and compare the code strings.'
         ],
         tips: [
-          'Nicle Inc does not hold, manage, or back up your private decryption keys on central servers. They never leave your phone.',
-          'If your contact changes their phone or reinstalls nicerapp, you will receive a security alert that their safety number has changed.'
+          'Nicle, Inc. does not hold, manage, or back up your private decryption keys on central servers. They never leave your phone.',
+          'If your contact changes their phone or reinstalls NicerApp, you will receive a security alert that their safety number has changed.'
         ]
       },
       {
@@ -142,7 +142,7 @@ export const helpProducts: HelpProduct[] = [
         title: 'Creating and restoring encrypted backups',
         description: 'Safeguard your messages manually to protect chats when moving to a new device.',
         steps: [
-          'Open nicerapp and navigate to Settings > Chat Configuration.',
+          'Open NicerApp and navigate to Settings > Chat Configuration.',
           'Select "Encrypted Backups" and tap the "Generate Keys" button.',
           'Write down the generated 32-character backup recovery key. Keep this key in a secure physical location.',
           'Tap "Backup Now" to bundle your conversation database into a single encrypted archive file.',
@@ -193,14 +193,14 @@ export const helpProducts: HelpProduct[] = [
         title: 'Managing local storage and media download settings',
         description: 'Save disk space and manage mobile data consumption by restricting media downloads.',
         steps: [
-          'Navigate to Settings > Storage & Data inside nicerapp.',
+          'Navigate to Settings > Storage & Data inside NicerApp.',
           'Under Media Auto-Download, specify whether files (photos, audio, videos) download on mobile data, Wi-Fi, or never.',
           'Tap "Manage Device Storage" to see an explicit breakdown of which chats are using the most storage.',
           'Use the batch-selection tool to delete massive attachments, shared videos, or document packages you no longer need.',
           'Toggle "Save to Gallery" off to prevent downloaded media from copying into your phone\'s default camera roll.'
         ],
         tips: [
-          'If you delete media from your nicerapp storage and do not have a backup, it is permanently erased.',
+          'If you delete media from your NicerApp storage and do not have a backup, it is permanently erased.',
           'Voice memos are always downloaded automatically to ensure critical conversational flows remain responsive.'
         ]
       }
@@ -208,7 +208,7 @@ export const helpProducts: HelpProduct[] = [
   },
   {
     id: 'niceraiplus',
-    name: 'nicer ai plus',
+    name: 'Nicer AI Plus',
     tagline: 'Our own AI assistant',
     logoKey: 'niceraiplus',
     accent: '#7c5cfc',
@@ -220,11 +220,11 @@ export const helpProducts: HelpProduct[] = [
         title: 'How to upload and analyze document files',
         description: 'Extract summaries, translate files, or query information from major document formats.',
         steps: [
-          'Open your nicer ai plus conversation portal and click on the attachment paperclip icon next to the input field.',
+          'Open your Nicer AI Plus conversation portal and click on the attachment paperclip icon next to the input field.',
           'Select your target file from your storage folder (supported types include PDF, DOCX, CSV, and XLSX formats).',
           'Wait for the file progress bar to finish loading and verify the green attachment bubble appears.',
           'Provide clear, explicit instructions (e.g. "Extract all action items from this transcript and format them as a table").',
-          'Press Enter. nicer ai plus will parse your file contents and output the response in seconds.'
+          'Press Enter. Nicer AI Plus will parse your file contents and output the response in seconds.'
         ],
         tips: [
           'File uploads are capped at 50MB per document. For large datasets, split the files prior to uploading.',
@@ -237,7 +237,7 @@ export const helpProducts: HelpProduct[] = [
         title: 'Configuring real-time voice speech parameters',
         description: 'Engage in natural voice conversations and select voice avatars.',
         steps: [
-          'Tap the microphone icon next to the chat bar inside the nicer ai plus interface.',
+          'Tap the microphone icon next to the chat bar inside the Nicer AI Plus interface.',
           'Grant microphone access to the browser if prompted by your system privacy manager.',
           'Speak your prompt naturally. You will see a live text transcription preview.',
           'Tap the stop button or pause speaking to submit the query to the assistant.',
@@ -274,12 +274,12 @@ export const helpProducts: HelpProduct[] = [
           'Describe the code you want to build (e.g., "Write a Python script that parses CSV rows and sends email reports").',
           'Specify the programming language, framework versions, and database systems to use.',
           'To debug existing code, paste the script inside a code block and paste the explicit error traces below it.',
-          'Ask nicer ai plus to explain the bugs, correct the logic, and write automated tests for the code.',
+          'Ask Nicer AI Plus to explain the bugs, correct the logic, and write automated tests for the code.',
           'Review the output and copy clean, formatted snippets directly from the code window.'
         ],
         tips: [
           'Use markdown formatting (triple backticks) when pasting code to maintain indentation and improve readability.',
-          'nicer ai plus can also explain complex algorithms or legacy code blocks in plain English.'
+          'Nicer AI Plus can also explain complex algorithms or legacy code blocks in plain English.'
         ]
       },
       {
