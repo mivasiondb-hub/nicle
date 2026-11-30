@@ -52,17 +52,42 @@ function cacheKey(url) {
   return pathname.length > 1 && pathname.endsWith('/') ? pathname.slice(0, -1) : pathname;
 }
 
+// How long a page may take on a slow network before the saved copy is shown instead.
+const NETWORK_TIMEOUT_MS = 4000;
+
+async function refresh(cache, key, request) {
+  const response = await fetch(request);
+  if (response.ok && response.type === 'basic') {
+    const copy = response.redirected
+      ? new Response(await response.clone().blob(), { status: response.status, statusText: response.statusText, headers: response.headers })
+      : response.clone();
+    await cache.put(key, copy);
+  }
+  return response;
+}
+
 async function respond(request, url) {
   const cache = await caches.open(CACHE);
-  const cached = await cache.match(cacheKey(url));
-  if (cached) return cached;
-  try {
-    return await fetch(request);
-  } catch (error) {
-    const home = request.mode === 'navigate' ? await cache.match('/') : undefined;
-    if (home) return home;
-    throw error;
+  const key = cacheKey(url);
+  const cached = await cache.match(key);
+
+  // Content-hashed files never change: serve them from the device.
+  if (cached && IMMUTABLE.test(url.pathname)) return cached;
+
+  // Everything else (pages, images, the sitemap) comes from the network first, so a new deploy
+  // shows on the first visit. The saved copy is used offline, or when the network is too slow.
+  const network = refresh(cache, key, request);
+  if (!cached) {
+    try {
+      return await network;
+    } catch (error) {
+      const home = request.mode === 'navigate' ? await cache.match('/') : undefined;
+      if (home) return home;
+      throw error;
+    }
   }
+  const timeout = new Promise((resolve) => setTimeout(() => resolve(cached), NETWORK_TIMEOUT_MS));
+  return Promise.race([network.catch(() => cached), timeout]);
 }
 
 self.addEventListener('fetch', (event) => {
