@@ -66,7 +66,6 @@ const pillars = [
             loading="eager"
             decoding="sync"
           />
-          <div class="secGlow" aria-hidden="true"></div>
         </div>
 
         <div class="secCopy" data-scroll-reveal="right">
@@ -139,27 +138,19 @@ const pillars = [
     position: relative;
     min-height: 380px;
     border-radius: var(--radiusLg);
-    background: radial-gradient(circle at 50% 40%, #2a1848 0%, #120a1c 55%, #08050e 100%);
+    background: var(--colorBrandSoft);
     display: grid;
     place-items: center;
     overflow: hidden;
-    box-shadow: var(--shadowLift);
   }
 
   .secImage {
-    width: min(70%, 280px);
+    width: min(58%, 240px);
     height: auto;
+    border-radius: 24%;
+    box-shadow: var(--shadowLift);
     position: relative;
     z-index: 1;
-  }
-
-  .secGlow {
-    position: absolute;
-    width: 240px;
-    height: 240px;
-    border-radius: 50%;
-    background: rgba(237, 53, 66, 0.22);
-    filter: blur(50px);
   }
 
   .secCopy p {
@@ -221,7 +212,7 @@ const pillars = [
   }
 
   .pillarCard:hover {
-    transform: translateY(-4px);
+    transform: translateY(-2px);
     box-shadow: var(--shadowSoft);
   }
 
@@ -229,7 +220,7 @@ const pillars = [
     display: block;
     font-family: var(--fontDisplay);
     font-size: 0.85rem;
-    font-weight: 700;
+    font-weight: 600;
     color: var(--colorBrand);
     margin-bottom: 0.65rem;
   }
@@ -246,21 +237,19 @@ const pillars = [
 
   .secBand {
     max-width: 900px;
-    margin: 0 auto 5rem;
+    margin: 5rem auto;
     padding: 3rem 2rem;
     text-align: center;
     border-radius: var(--radiusLg);
-    background: linear-gradient(135deg, #14080c, #2a1018 50%, #ED3542);
-    color: white;
+    background: var(--colorBrandSoft);
   }
 
   .secBand h2 {
-    color: white;
     margin-bottom: 0.65rem;
   }
 
   .secBand p {
-    color: rgba(255, 255, 255, 0.75);
+    color: var(--colorText);
     margin-bottom: 1.5rem;
   }
 

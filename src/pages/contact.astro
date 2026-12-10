@@ -72,7 +72,7 @@ const faqs = [
   },
   {
     q: 'Where is Nicle based?',
-    a: 'Nicle is a worldwide company. Nicle, Inc. is incorporated in Delaware, USA, and Nicle PLC is registered in Port Harcourt, Nigeria. As a subsidiary of All Things Web Technology Inc., Nicle also has presence across Ontario (Canada), Africa, and Australia.',
+    a: 'Nicle is a worldwide company. Nicle, Inc. is incorporated in Delaware, USA, and has an office in Port Harcourt, Nigeria.',
   },
 ];
 
@@ -88,10 +88,6 @@ const contactSchema = {
     name: 'Nicle, Inc.',
     email: contactEmail,
     url: 'https://nicleinc.com',
-    parentOrganization: {
-      '@type': 'Organization',
-      name: 'All Things Web Technology Inc.',
-    },
   },
 };
 
@@ -255,7 +251,7 @@ const productLinks = productSeo.map((p) => ({
         <span class="sectionLabel">Where we work</span>
         <h2 class="sectionTitle">A worldwide team, one company</h2>
         <p class="sectionLead">
-          Registered in the USA and Nigeria, and a subsidiary of All Things Web Technology Inc., Nicle builds technology for real human connection everywhere.
+          Registered in the USA, Nicle builds technology for real human connection everywhere.
         </p>
         <div class="regionsRow">
           <article>
@@ -264,7 +260,7 @@ const productLinks = productSeo.map((p) => ({
           </article>
           <article>
             <strong>Nigeria</strong>
-            <p>Nicle PLC · 1 Nicle Way, Port Harcourt 500101, Rivers, Nigeria</p>
+            <p>1 Nicle Way, Port Harcourt 500101, Rivers, Nigeria</p>
           </article>
           <article>
             <strong>Ontario, Canada</strong>
@@ -330,10 +326,6 @@ const productLinks = productSeo.map((p) => ({
   .contactHero {
     padding: calc(var(--headerHeight) + 5.5rem) 1.5rem 2.5rem;
     text-align: center;
-    background:
-      radial-gradient(ellipse 70% 55% at 50% -10%, rgba(237, 53, 66, 0.08), transparent 60%),
-      radial-gradient(ellipse 50% 40% at 85% 20%, rgba(91, 124, 250, 0.08), transparent 55%),
-      var(--colorBg);
   }
 
   .contactHeroInner {
@@ -344,7 +336,7 @@ const productLinks = productSeo.map((p) => ({
   .contactHero h1 {
     font-family: var(--fontDisplay);
     font-size: clamp(2.6rem, 6vw, 4rem);
-    font-weight: 700;
+    font-weight: 600;
     letter-spacing: -0.03em;
     color: var(--colorInk);
     line-height: 1.1;
@@ -384,23 +376,21 @@ const productLinks = productSeo.map((p) => ({
   }
 
   .actionCard:hover {
-    transform: translateY(-4px);
+    transform: translateY(-2px);
     box-shadow: 0 16px 40px rgba(20, 20, 24, 0.08);
   }
 
   .actionCardHelp {
-    background: rgba(138, 180, 248, 0.14);
+    background: rgba(26, 95, 216, 0.14);
   }
 
   .actionCardCareers {
-    background: rgba(129, 201, 149, 0.14);
+    background: rgba(26, 95, 216, 0.14);
   }
 
   .actionLabel {
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
+    font-size: 0.875rem;
+    font-weight: 600;
     color: var(--colorTextMuted);
   }
 
@@ -415,7 +405,7 @@ const productLinks = productSeo.map((p) => ({
   }
 
   .actionIcon {
-    color: #8ab4f8;
+    color: var(--colorBrand);
     display: grid;
     place-items: center;
   }
@@ -446,7 +436,7 @@ const productLinks = productSeo.map((p) => ({
     color: var(--colorBrand);
     font-family: var(--fontDisplay);
     font-size: clamp(1.1rem, 2vw, 1.35rem);
-    font-weight: 700;
+    font-weight: 600;
     letter-spacing: -0.01em;
     box-shadow: var(--shadowSoft);
     transition: transform 0.3s var(--easeOutExpo), border-color 0.25s ease;
@@ -454,7 +444,7 @@ const productLinks = productSeo.map((p) => ({
 
   .emailChip:hover {
     transform: translateY(-2px);
-    border-color: rgba(237, 53, 66, 0.35);
+    border-color: rgba(26, 95, 216, 0.35);
   }
 
   .emailMark {
@@ -565,12 +555,12 @@ const productLinks = productSeo.map((p) => ({
     padding: 1.15rem 1rem;
     border-radius: 14px;
     background: var(--colorCard);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    border: 1px solid var(--colorBorder);
     transition: border-color 0.25s ease, transform 0.3s var(--easeOutExpo);
   }
 
   .productHelpCard:hover {
-    border-color: #8ab4f8;
+    border-color: var(--colorBrand);
     transform: translateY(-2px);
   }
 
@@ -622,7 +612,7 @@ const productLinks = productSeo.map((p) => ({
   .careersGrid article {
     padding: 1.25rem 1.3rem;
     border-radius: 14px;
-    background: rgba(129, 201, 149, 0.14);
+    background: rgba(26, 95, 216, 0.14);
   }
 
   .careersGrid h3 {
@@ -638,8 +628,8 @@ const productLinks = productSeo.map((p) => ({
 
   .regionsSection {
     padding: 4.5rem 1.5rem;
-    background: linear-gradient(180deg, #0e1420 0%, #141824 100%);
-    color: rgba(255, 255, 255, 0.78);
+    background: var(--colorBrandSoft);
+    color: var(--colorText);
   }
 
   .regionsInner {
@@ -648,16 +638,8 @@ const productLinks = productSeo.map((p) => ({
     text-align: center;
   }
 
-  .regionsInner .sectionLabel {
-    color: rgba(255, 255, 255, 0.55);
-  }
-
-  .regionsInner .sectionTitle {
-    color: white;
-  }
-
   .regionsInner .sectionLead {
-    color: rgba(255, 255, 255, 0.65);
+    color: var(--colorText);
     margin: 0 auto 2rem;
   }
 
@@ -670,14 +652,13 @@ const productLinks = productSeo.map((p) => ({
 
   .regionsRow article {
     padding: 1.35rem 1.25rem;
-    border-radius: 14px;
-    background: rgba(255, 255, 255, 0.06);
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: var(--radiusMd);
+    background: var(--colorWhite);
   }
 
   .regionsRow strong {
     display: block;
-    color: white;
+    color: var(--colorInk);
     margin-bottom: 0.4rem;
   }
 

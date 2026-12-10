@@ -214,7 +214,7 @@ export function buildProductFaqSchema(product: ProductSeo) {
         name: `Who makes ${product.name}?`,
         acceptedAnswer: {
           '@type': 'Answer',
-          text: `${product.name} is built by Nicle, Inc., a subsidiary of All Things Web Technology Inc., as part of the Nicer Ecosystem.`,
+          text: `${product.name} is built by Nicle, Inc. as part of the Nicer Ecosystem.`,
         },
       },
       {

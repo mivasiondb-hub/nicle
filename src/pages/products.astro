@@ -117,7 +117,7 @@ const standardProducts = products.filter((p) => p.id !== 'niceraiplus');
             </div>
 
             <div class="productCopy">
-              <span class="productAccent" style={`color: ${product.accent}`}>{product.tagline}</span>
+              <span class="productAccent">{product.tagline}</span>
               <h2 class="productTitle">{product.name}</h2>
               <p class="productDesc">{product.description}</p>
 
@@ -185,7 +185,7 @@ const standardProducts = products.filter((p) => p.id !== 'niceraiplus');
   .dockContainer {
     max-width: 860px;
     margin: 0 auto;
-    background: linear-gradient(180deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.02) 100%);
+    background: var(--colorWhite);
     border: 1px solid var(--colorBorder);
     border-radius: 24px;
     padding: 1.25rem 2rem;
@@ -198,10 +198,8 @@ const standardProducts = products.filter((p) => p.id !== 'niceraiplus');
   }
 
   .dockLabel {
-    font-size: 0.8125rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
+    font-size: 0.875rem;
+    font-weight: 600;
     color: var(--colorBrand);
     white-space: nowrap;
   }
@@ -223,7 +221,7 @@ const standardProducts = products.filter((p) => p.id !== 'niceraiplus');
   }
 
   .dockItem:hover {
-    transform: translateY(-4px);
+    transform: translateY(-2px);
   }
 
   .dockBubble {
@@ -284,7 +282,7 @@ const standardProducts = products.filter((p) => p.id !== 'niceraiplus');
   }
 
   .productBlock {
-    background: linear-gradient(180deg, var(--colorSurfaceElevated) 0%, var(--colorCard) 100%);
+    background: var(--colorSurface);
     border: 1px solid var(--colorBorder);
     border-radius: var(--radiusLg);
     padding: clamp(2rem, 4vw, 3rem);
@@ -334,7 +332,7 @@ const standardProducts = products.filter((p) => p.id !== 'niceraiplus');
   }
 
   .productFloat:hover {
-    transform: translateY(-6px) scale(1.04);
+    transform: translateY(-2px);
     box-shadow: 0 22px 46px rgba(0, 0, 0, 0.18);
   }
 
@@ -361,17 +359,16 @@ const standardProducts = products.filter((p) => p.id !== 'niceraiplus');
   }
 
   .productAccent {
-    font-size: 0.8125rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
+    color: var(--colorBrand);
+    font-size: 0.875rem;
+    font-weight: 600;
     margin-bottom: 0.4rem;
   }
 
   .productTitle {
     font-family: var(--fontDisplay);
     font-size: clamp(1.75rem, 3.5vw, 2.35rem);
-    font-weight: 700;
+    font-weight: 600;
     color: var(--colorInk);
     margin-bottom: 0.75rem;
     letter-spacing: -0.02em;
@@ -440,7 +437,7 @@ const standardProducts = products.filter((p) => p.id !== 'niceraiplus');
   .stackChip {
     padding: 0.75rem 1.4rem;
     font-family: var(--fontDisplay);
-    font-weight: 700;
+    font-weight: 600;
     font-size: 0.925rem;
     color: var(--colorInk);
     background: var(--colorCard);
@@ -455,22 +452,22 @@ const standardProducts = products.filter((p) => p.id !== 'niceraiplus');
   }
 
   .stackChip:hover {
-    transform: translateY(-3px);
+    transform: translateY(-2px);
     color: var(--colorBrand);
-    border-color: rgba(237, 53, 66, 0.3);
+    border-color: rgba(26, 95, 216, 0.3);
     box-shadow: var(--shadowSoft);
   }
 
   .stackChipHot {
     color: #ffffff;
-    background: linear-gradient(135deg, #7c5cfc, #ED3542);
+    background: var(--colorBrand);
     border-color: transparent;
-    box-shadow: 0 6px 20px rgba(237, 53, 66, 0.25);
+    box-shadow: 0 6px 20px rgba(26, 95, 216, 0.25);
   }
 
   .stackChipHot:hover {
     color: #ffffff;
-    transform: translateY(-3px) scale(1.03);
+    transform: translateY(-2px);
     box-shadow: 0 10px 28px rgba(124, 92, 252, 0.35);
   }
 

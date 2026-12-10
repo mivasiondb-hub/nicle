@@ -7,7 +7,6 @@ const preview = newsItems.slice(0, 3);
 <section class="newsSection">
   <div class="newsInner">
     <div class="newsHeader" data-scroll-reveal>
-      <span class="sectionLabel">News</span>
       <h2 class="sectionTitle">Latest from Nicle, Inc.</h2>
     </div>
 
@@ -25,89 +24,79 @@ const preview = newsItems.slice(0, 3);
     </div>
 
     <div class="newsCta" data-scroll-reveal>
-      <a href="/news" class="btnGhost">View all news →</a>
+      <a href="/news" class="btnOutline">View all news</a>
     </div>
   </div>
 </section>
 
 <style>
   .newsSection {
-    padding: 5rem 2rem;
+    padding: clamp(4rem, 8vw, 6.5rem) 1.5rem;
     background: var(--colorSurface);
   }
 
   .newsInner {
-    max-width: 1280px;
+    max-width: 1200px;
     margin: 0 auto;
   }
 
   .newsHeader {
-    margin-bottom: 2.5rem;
+    margin-bottom: 2rem;
+    text-align: center;
   }
 
   .newsGrid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1.25rem;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
   }
 
   .newsCard {
     display: block;
-    padding: 1.75rem;
+    padding: 2rem;
     background: var(--colorCard);
-    border-radius: var(--radiusMd);
-    border: 1px solid var(--colorBorder);
-    transition:
-      transform 0.45s var(--easeOutExpo),
-      box-shadow 0.45s ease,
-      border-color 0.35s ease;
+    border-radius: var(--radiusLg);
   }
 
   .newsCard:hover {
-    transform: translateY(-6px);
     box-shadow: var(--shadowSoft);
-    border-color: rgba(237, 53, 66, 0.16);
   }
 
   .newsMeta {
     display: flex;
-    align-items: center;
-    gap: 0.65rem;
-    margin-bottom: 0.85rem;
+    gap: 0.75rem;
+    margin-bottom: 0.9rem;
+    font-size: 0.875rem;
   }
 
   .newsCat {
-    font-size: 0.7rem;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+    font-weight: 600;
     color: var(--colorBrand);
   }
 
   .newsDate {
-    font-size: 0.8rem;
-    font-weight: 600;
     color: var(--colorTextMuted);
   }
 
   .newsTitle {
-    font-size: 1.05rem;
-    margin-bottom: 0.55rem;
+    margin-bottom: 0.6rem;
+    font-size: 1.3rem;
+    font-weight: 500;
+    line-height: 1.3;
   }
 
   .newsExcerpt {
-    font-size: 0.9rem;
     color: var(--colorTextMuted);
   }
 
   .newsCta {
-    margin-top: 2rem;
+    margin-top: 2.5rem;
     text-align: center;
   }
 
   @media (max-width: 900px) {
     .newsGrid {
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
     }
   }
 </style>

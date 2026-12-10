@@ -174,6 +174,7 @@ const categories = [...new Set(product.articles.map((a) => a.category))];
   }
 
   .hcpBreadcrumbs a {
+    padding: 0.2rem 0;
     color: var(--colorTextMuted);
     transition: color 0.2s ease;
   }
@@ -183,7 +184,7 @@ const categories = [...new Set(product.articles.map((a) => a.category))];
   }
 
   .hcpBreadcrumbs .separator {
-    color: var(--colorBorder);
+    color: var(--colorTextMuted);
   }
 
   .hcpBreadcrumbs .active {
@@ -215,7 +216,7 @@ const categories = [...new Set(product.articles.map((a) => a.category))];
   .hcpTitle {
     font-family: var(--fontDisplay);
     font-size: clamp(1.85rem, 4vw, 2.5rem);
-    font-weight: 700;
+    font-weight: 600;
     color: var(--colorInk);
     line-height: 1.15;
     margin-bottom: 0.35rem;
@@ -255,7 +256,7 @@ const categories = [...new Set(product.articles.map((a) => a.category))];
   .hcpCategoryTitle {
     font-family: var(--fontDisplay);
     font-size: 1.35rem;
-    font-weight: 700;
+    font-weight: 600;
     color: var(--colorInk);
     margin-bottom: 1.25rem;
     border-bottom: 1px solid var(--colorBorder);
@@ -281,7 +282,7 @@ const categories = [...new Set(product.articles.map((a) => a.category))];
 
   .hcpArticleLink:hover {
     transform: translateY(-2px);
-    border-color: rgba(237, 53, 66, 0.22);
+    border-color: rgba(26, 95, 216, 0.22);
     box-shadow: 0 8px 24px rgba(10, 10, 11, 0.04);
   }
 
@@ -343,7 +344,7 @@ const categories = [...new Set(product.articles.map((a) => a.category))];
   .hcpSidebarCard h3 {
     font-family: var(--fontDisplay);
     font-size: 1.15rem;
-    font-weight: 700;
+    font-weight: 600;
     color: var(--colorInk);
     margin-bottom: 0.65rem;
   }

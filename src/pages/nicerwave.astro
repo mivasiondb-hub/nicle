@@ -251,8 +251,8 @@ const features = [
 
 <style>
   .nwPage {
-    background: #090a10;
-    color: #f1f3f9;
+    background: var(--colorBg);
+    color: var(--colorText);
     min-height: 100vh;
   }
 
@@ -265,9 +265,6 @@ const features = [
   /* Hero */
   .nwHero {
     padding: calc(var(--headerHeight) + 4rem) 0 4rem;
-    background: radial-gradient(circle at 50% 20%, rgba(108, 92, 231, 0.22) 0%, transparent 60%),
-                radial-gradient(circle at 80% 50%, rgba(0, 210, 255, 0.12) 0%, transparent 50%),
-                #090a10;
     text-align: center;
   }
 
@@ -284,8 +281,7 @@ const features = [
     height: 96px;
     border-radius: 24px;
     background: #000;
-    border: 2px solid rgba(108, 92, 231, 0.4);
-    box-shadow: 0 12px 36px rgba(108, 92, 231, 0.35);
+    box-shadow: var(--shadowSoft);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -301,33 +297,29 @@ const features = [
   }
 
   .nwEyebrow {
-    font-size: 0.8125rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
-    color: #a29bfe;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--colorBrand);
     margin-bottom: 0.75rem;
   }
 
   .nwTitle {
     font-size: clamp(2.4rem, 5vw, 3.8rem);
-    font-weight: 800;
+    font-weight: 600;
     line-height: 1.1;
-    color: #ffffff;
+    color: var(--colorInk);
     margin-bottom: 1.25rem;
     letter-spacing: -0.03em;
   }
 
   .nwAccent {
-    background: linear-gradient(135deg, #a29bfe 0%, #6c5ce7 50%, #00d2ff 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+    color: var(--colorBrand);
   }
 
   .nwLead {
     font-size: clamp(1.05rem, 1.8vw, 1.25rem);
     line-height: 1.6;
-    color: #b2becd;
+    color: var(--colorTextMuted);
     margin-bottom: 2rem;
   }
 
@@ -338,58 +330,50 @@ const features = [
     justify-content: center;
   }
 
-  .nwBtnPrimary {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    padding: 0.85rem 1.6rem;
-    border-radius: 14px;
-    background: linear-gradient(135deg, #6c5ce7, #5b48e0);
-    color: #ffffff;
-    font-weight: 600;
-    font-size: 0.9375rem;
-    text-decoration: none;
-    box-shadow: 0 8px 24px rgba(108, 92, 231, 0.35);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-  }
-
-  .nwBtnPrimary:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 12px 30px rgba(108, 92, 231, 0.5);
-  }
-
+  .nwBtnPrimary,
   .nwBtnSecondary {
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
-    padding: 0.85rem 1.4rem;
-    border-radius: 14px;
-    background: rgba(255, 255, 255, 0.08);
-    color: #ffffff;
-    font-weight: 600;
+    min-height: 48px;
+    padding: 0.7rem 1.6rem;
     font-size: 0.9375rem;
-    text-decoration: none;
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    transition: background 0.2s ease, transform 0.2s ease;
+    font-weight: 600;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    transition: background 0.2s ease, border-color 0.2s ease;
+  }
+
+  .nwBtnPrimary {
+    color: var(--colorWhite);
+    background: var(--colorBrand);
+  }
+
+  .nwBtnPrimary:hover {
+    background: var(--colorBrandHover);
+  }
+
+  .nwBtnSecondary {
+    color: var(--colorBrand);
+    background: var(--colorWhite);
+    border-color: var(--colorBorderStrong);
   }
 
   .nwBtnSecondary:hover {
-    background: rgba(255, 255, 255, 0.14);
-    transform: translateY(-2px);
+    background: var(--colorBrandSoft);
+    border-color: var(--colorBrand);
   }
 
   .nwHeroNote {
     font-size: 0.875rem;
-    color: #7b889b;
+    color: var(--colorTextMuted);
     margin-top: 1.25rem;
   }
 
   /* Pillars */
   .nwPillarsSection {
     padding: 3rem 0;
-    background: #0d0f17;
-    border-top: 1px solid rgba(255, 255, 255, 0.07);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    background: var(--colorSurface);
   }
 
   .nwPillarsGrid {
@@ -402,17 +386,16 @@ const features = [
     display: flex;
     gap: 1rem;
     padding: 1.25rem;
-    background: rgba(255, 255, 255, 0.03);
-    border: 1px solid rgba(255, 255, 255, 0.06);
-    border-radius: 16px;
+    background: var(--colorCard);
+    border-radius: 20px;
   }
 
   .nwPillarCheck {
     width: 28px;
     height: 28px;
     border-radius: 8px;
-    background: rgba(108, 92, 231, 0.2);
-    color: #a29bfe;
+    background: var(--colorBrandSoft);
+    color: var(--colorBrand);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -422,14 +405,14 @@ const features = [
 
   .nwPillarTitle {
     font-size: 1rem;
-    font-weight: 700;
-    color: #ffffff;
+    font-weight: 600;
+    color: var(--colorInk);
     margin-bottom: 0.35rem;
   }
 
   .nwPillarText {
     font-size: 0.875rem;
-    color: #9aa7b9;
+    color: var(--colorTextMuted);
     line-height: 1.5;
     margin: 0;
   }
@@ -447,15 +430,15 @@ const features = [
 
   .nwSectionTitle {
     font-size: clamp(2rem, 3.5vw, 2.75rem);
-    font-weight: 800;
-    color: #ffffff;
+    font-weight: 600;
+    color: var(--colorInk);
     letter-spacing: -0.02em;
     margin-bottom: 1rem;
   }
 
   .nwSectionLead {
     font-size: 1.125rem;
-    color: #9aa7b9;
+    color: var(--colorTextMuted);
     line-height: 1.6;
   }
 
@@ -466,19 +449,13 @@ const features = [
   }
 
   .nwFeatureCard {
-    background: linear-gradient(180deg, rgba(255, 255, 255, 0.04) 0%, rgba(255, 255, 255, 0.02) 100%);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: 24px;
+    background: var(--colorSurface);
+    border-radius: 28px;
     padding: clamp(2rem, 4vw, 3rem);
     display: grid;
     grid-template-columns: 1fr 280px;
     gap: 2.5rem;
     align-items: center;
-    transition: border-color 0.3s ease;
-  }
-
-  .nwFeatureCard:hover {
-    border-color: rgba(108, 92, 231, 0.35);
   }
 
   .nwCardReverse {
@@ -508,27 +485,22 @@ const features = [
 
   .nwFeatureTag {
     display: inline-block;
-    font-size: 0.75rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    color: #a29bfe;
-    background: rgba(108, 92, 231, 0.15);
-    padding: 0.3rem 0.75rem;
-    border-radius: 8px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--colorBrand);
     margin-bottom: 0.75rem;
   }
 
   .nwFeatureHeading {
     font-size: clamp(1.4rem, 2.2vw, 1.85rem);
-    font-weight: 700;
-    color: #ffffff;
+    font-weight: 600;
+    color: var(--colorInk);
     margin-bottom: 0.75rem;
   }
 
   .nwFeatureLead {
     font-size: 1rem;
-    color: #b2becd;
+    color: var(--colorTextMuted);
     line-height: 1.6;
     margin-bottom: 1.25rem;
   }
@@ -547,22 +519,21 @@ const features = [
     align-items: center;
     gap: 0.65rem;
     font-size: 0.9375rem;
-    color: #d1d8e0;
+    color: var(--colorText);
   }
 
   .nwBulletDot {
     width: 6px;
     height: 6px;
     border-radius: 50%;
-    background: #6c5ce7;
+    background: var(--colorBrand);
     flex-shrink: 0;
   }
 
   .nwFeatureGraphic {
     height: 180px;
     border-radius: 18px;
-    background: radial-gradient(circle at 50% 50%, rgba(108, 92, 231, 0.25) 0%, rgba(20, 16, 45, 0.6) 80%);
-    border: 1px solid rgba(108, 92, 231, 0.2);
+    background: #dbe8fd;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -573,26 +544,24 @@ const features = [
     align-items: center;
     gap: 0.5rem;
     padding: 0.6rem 1.25rem;
-    background: rgba(0, 0, 0, 0.6);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: var(--colorWhite);
     border-radius: 100px;
   }
 
   .nwBadgeIcon {
-    color: #a29bfe;
+    color: var(--colorBrand);
   }
 
   .nwBadgeText {
     font-size: 0.875rem;
     font-weight: 600;
-    color: #ffffff;
+    color: var(--colorInk);
   }
 
   /* CTA Band */
   .nwCtaBand {
     padding: 5rem 0;
-    background: linear-gradient(180deg, #090a10 0%, #10121d 100%);
-    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    background: var(--colorBrandSoft);
     text-align: center;
   }
 
@@ -602,14 +571,14 @@ const features = [
 
   .nwCtaTitle {
     font-size: clamp(2rem, 3.5vw, 2.6rem);
-    font-weight: 800;
-    color: #ffffff;
+    font-weight: 600;
+    color: var(--colorInk);
     margin-bottom: 1rem;
   }
 
   .nwCtaLead {
     font-size: 1.125rem;
-    color: #9aa7b9;
+    color: var(--colorTextMuted);
     margin-bottom: 2rem;
   }
 </style>

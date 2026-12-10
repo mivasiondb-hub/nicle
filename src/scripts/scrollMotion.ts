@@ -16,15 +16,9 @@ if (window.__nicleMotion) {
 }
 
 function bootMotion() {
-  initScrollProgress();
-  initScrollMotion();
   initStaggerGroups();
-  initMagneticButtons();
-  initTiltCards();
-  initLinkRipple();
   initHashFocus();
   initDetailsMotion();
-  initCursorGlow();
   // Prepare reveals before motionReady so above-fold content never flashes white
   initRevealObserver();
 }
@@ -45,80 +39,6 @@ function revealElement(el: HTMLElement) {
   if (el.hasAttribute('data-stagger')) {
     el.classList.add('staggerActive');
   }
-}
-
-function initScrollProgress() {
-  const bar = document.querySelector<HTMLElement>('[data-scroll-progress]');
-  if (!bar) return;
-
-  let ticking = false;
-
-  function update() {
-    ticking = false;
-    const doc = document.documentElement;
-    const max = doc.scrollHeight - window.innerHeight;
-    const progress = max > 0 ? Math.min(Math.max(window.scrollY / max, 0), 1) : 0;
-    bar!.style.transform = `scaleX(${progress})`;
-  }
-
-  window.addEventListener(
-    'scroll',
-    () => {
-      if (ticking) return;
-      ticking = true;
-      requestAnimationFrame(update);
-    },
-    { passive: true }
-  );
-
-  update();
-}
-
-function initScrollMotion() {
-  const header = document.querySelector('[data-header]');
-  const hero = document.querySelector('[data-hero]');
-  const heroContent = document.querySelector('[data-hero-content]');
-  const parallaxEls = document.querySelectorAll('[data-parallax]');
-  const allowParallax = !prefersReducedMotion() && !isCoarsePointer();
-
-  let ticking = false;
-
-  function onScroll() {
-    if (ticking) return;
-    ticking = true;
-
-    requestAnimationFrame(() => {
-      const scrollY = window.scrollY;
-
-      if (header) {
-        header.classList.toggle('headerScrolled', scrollY > 24);
-      }
-
-      if (allowParallax && hero && heroContent) {
-        const heroHeight = hero.clientHeight || 600;
-        const progress = Math.min(scrollY / heroHeight, 1);
-        const contentY = scrollY * 0.28;
-        const contentScale = 1 - progress * 0.06;
-        const contentOpacity = Math.max(1 - progress * 0.55, 0);
-
-        (heroContent as HTMLElement).style.transform =
-          `translate3d(0, ${contentY}px, 0) scale(${contentScale})`;
-        (heroContent as HTMLElement).style.opacity = String(contentOpacity);
-      }
-
-      if (allowParallax) {
-        parallaxEls.forEach((el) => {
-          const speed = parseFloat(el.getAttribute('data-parallax') ?? '0.2');
-          (el as HTMLElement).style.transform = `translate3d(0, ${scrollY * speed}px, 0)`;
-        });
-      }
-
-      ticking = false;
-    });
-  }
-
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
 }
 
 function isMobileViewport(): boolean {
@@ -178,76 +98,6 @@ function initStaggerGroups() {
   });
 }
 
-function initMagneticButtons() {
-  if (prefersReducedMotion() || isCoarsePointer()) return;
-
-  document.querySelectorAll('.btnPrimary, .headerCta, .btnOutline').forEach((btn) => {
-    btn.addEventListener('mousemove', (e) => {
-      const rect = (btn as HTMLElement).getBoundingClientRect();
-      const x = ((e as MouseEvent).clientX - rect.left) / rect.width - 0.5;
-      const y = ((e as MouseEvent).clientY - rect.top) / rect.height - 0.5;
-      (btn as HTMLElement).style.transform = `translate(${x * 7}px, ${y * 5 - 2}px)`;
-    });
-
-    btn.addEventListener('mouseleave', () => {
-      (btn as HTMLElement).style.transform = '';
-    });
-  });
-}
-
-function initTiltCards() {
-  if (prefersReducedMotion() || isCoarsePointer()) return;
-
-  const selectors = [
-    '[data-tilt]',
-    '.featureCard',
-    '.actionCard',
-    '.productHelpCard',
-    '.leaderCard',
-    '.pillarCard',
-    '.principleCard',
-    '.useCard',
-    '.infoBlock',
-    '.newsCard',
-    '.psFeatureCard',
-    '.productCard',
-  ].join(', ');
-
-  document.querySelectorAll(selectors).forEach((card) => {
-    const el = card as HTMLElement;
-    if (el.dataset.tiltBound) return;
-    el.dataset.tiltBound = 'true';
-    el.classList.add('tiltReady');
-
-    el.addEventListener('mousemove', (e) => {
-      const rect = el.getBoundingClientRect();
-      const x = ((e as MouseEvent).clientX - rect.left) / rect.width;
-      const y = ((e as MouseEvent).clientY - rect.top) / rect.height;
-      const rotateY = (x - 0.5) * 8;
-      const rotateX = (0.5 - y) * 8;
-      el.style.setProperty('--tiltX', `${rotateX}deg`);
-      el.style.setProperty('--tiltY', `${rotateY}deg`);
-      el.style.setProperty('--tiltPx', `${(x * 100).toFixed(1)}%`);
-      el.style.setProperty('--tiltPy', `${(y * 100).toFixed(1)}%`);
-      el.classList.add('isTilting');
-    });
-
-    el.addEventListener('mouseleave', () => {
-      el.classList.remove('isTilting');
-      el.style.setProperty('--tiltX', '0deg');
-      el.style.setProperty('--tiltY', '0deg');
-    });
-  });
-}
-
-function initLinkRipple() {
-  if (prefersReducedMotion()) return;
-
-  document.querySelectorAll('.btnPrimary, .headerCta').forEach((btn) => {
-    btn.classList.add('hasShine');
-  });
-}
-
 function initHashFocus() {
   const hash = window.location.hash;
   if (!hash) return;
@@ -262,44 +112,6 @@ function initHashFocus() {
     target.classList.add('hashFocus');
     window.setTimeout(() => target.classList.remove('hashFocus'), 1600);
   });
-}
-
-function initCursorGlow() {
-  const glow = document.querySelector<HTMLElement>('[data-cursor-glow]');
-  if (!glow || prefersReducedMotion() || isCoarsePointer()) return;
-
-  let targetX = window.innerWidth / 2;
-  let targetY = window.innerHeight / 3;
-  let x = targetX;
-  let y = targetY;
-  let running = false;
-
-  function frame() {
-    x += (targetX - x) * 0.12;
-    y += (targetY - y) * 0.12;
-    glow!.style.transform = `translate3d(${x}px, ${y}px, 0)`;
-    if (Math.abs(targetX - x) > 0.5 || Math.abs(targetY - y) > 0.5) {
-      requestAnimationFrame(frame);
-    } else {
-      running = false;
-    }
-  }
-
-  window.addEventListener(
-    'pointermove',
-    (e) => {
-      targetX = e.clientX;
-      targetY = e.clientY;
-      glow.classList.add('isActive');
-      if (!running) {
-        running = true;
-        requestAnimationFrame(frame);
-      }
-    },
-    { passive: true }
-  );
-
-  document.addEventListener('pointerleave', () => glow.classList.remove('isActive'));
 }
 
 function initDetailsMotion() {

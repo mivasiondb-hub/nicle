@@ -59,23 +59,18 @@ const stores = [
     min-width: 172px;
     padding: 0.6rem 1.15rem 0.6rem 0.95rem;
     border-radius: 14px;
-    background: linear-gradient(180deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.03));
-    border: 1px solid rgba(255, 255, 255, 0.16);
-    color: #ffffff;
+    background: var(--colorInk);
+    color: var(--colorWhite);
     text-decoration: none;
-    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
-    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+    transition: background 0.2s ease;
   }
 
   .storeBtn:hover {
-    transform: translateY(-2px);
-    border-color: rgba(255, 93, 105, 0.6);
-    background: linear-gradient(180deg, rgba(255, 255, 255, 0.13), rgba(255, 255, 255, 0.05));
-    box-shadow: 0 14px 34px rgba(237, 53, 66, 0.25);
+    background: #3a3c41;
   }
 
   .storeBtn:focus-visible {
-    outline: 2px solid var(--colorBrandText, #ff5d69);
+    outline: 2px solid var(--colorBrand);
     outline-offset: 3px;
   }
 
@@ -94,13 +89,13 @@ const stores = [
     font-size: 0.72rem;
     font-weight: 500;
     letter-spacing: 0.02em;
-    color: rgba(255, 255, 255, 0.72);
+    color: rgba(255, 255, 255, 0.85);
   }
 
   .storeBig {
     font-family: var(--fontDisplay);
     font-size: 1.05rem;
-    font-weight: 700;
+    font-weight: 600;
     letter-spacing: -0.01em;
   }
 

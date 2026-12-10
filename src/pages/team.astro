@@ -5,23 +5,23 @@ import PageHero from '../components/PageHero.astro';
 import Footer from '../components/Footer.astro';
 import { leadership } from '../data/leadership';
 
-const founders = [leadership[0], leadership[1]]; // Mr. Highness HC and Mr. Justice Friday
+const founders = [leadership[0], leadership[1]]; // Highness Chinedu and Justice Friday
 const executiveTeam = leadership.slice(2); // Mrs. Kiowa George, Divine Amadi, Confidence G. Nwigwe Oluebubechi
 ---
 
 <BaseLayout
-  title="Team | Leadership of Nicle, Inc. & All Things Web Technology"
-  description="Meet Nicle, Inc. leadership: Mr. Highness HC, Mr. Justice Friday, Mrs. Kiowa Assing George, Divine Amadi, and Confidence G. Nwigwe Oluebubechi — the team building the Nicer Ecosystem."
+  title="Team | Leadership of Nicle, Inc."
+  description="Meet Nicle, Inc. leadership: Highness Chinedu, Justice Friday, Mrs. Kiowa Assing George, Divine Amadi, and Confidence G. Nwigwe Oluebubechi — the team building the Nicer Ecosystem."
   activeNav="team"
   image="/og-default.png"
   canonical="/team"
-  keywords="Nicle, Inc. team, Highness HC, Justice Friday, Kiowa George, Divine Amadi, Confidence Nwigwe, Nicle leadership, founders"
+  keywords="Nicle, Inc. team, Highness Chinedu, Highness HC, Justice Friday, Kiowa George, Divine Amadi, Confidence Nwigwe, Nicle leadership, founders"
 >
   <Header active="team" />
   <main>
     <PageHero
       label="Team"
-      title='The people Behind <span class="accent">Nicle</span>'
+      title='The people behind <span class="accent">Nicle</span>'
       subtitle="Leadership across operations, finance, project delivery, marketing, and vision — growing a privacy first, AI powered ecosystem worldwide."
       primaryCta={{ label: 'About Nicle', href: '/about' }}
       secondaryCta={{ label: 'View products', href: '/products' }}
@@ -33,7 +33,7 @@ const executiveTeam = leadership.slice(2); // Mrs. Kiowa George, Divine Amadi, C
         <span class="sectionLabel">Founding Leadership</span>
         <h2 class="sectionTitle">The visionaries behind Nicle</h2>
         <p class="sectionLead">
-          Founded by Mr. Highness HC and Mr. Justice Friday to pioneer proprietary AI models, encrypted communications, and the global Nicer Ecosystem.
+          Founded by Highness Chinedu and Justice Friday to pioneer proprietary AI models, encrypted communications, and the global Nicer Ecosystem.
         </p>
       </div>
 
@@ -162,10 +162,8 @@ const executiveTeam = leadership.slice(2); // Mrs. Kiowa George, Divine Amadi, C
 
   .sectionLabel {
     display: inline-block;
-    font-size: 0.8125rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
+    font-size: 0.875rem;
+    font-weight: 600;
     color: var(--colorBrand);
     margin-bottom: 0.5rem;
   }
@@ -173,7 +171,7 @@ const executiveTeam = leadership.slice(2); // Mrs. Kiowa George, Divine Amadi, C
   .sectionTitle {
     font-family: var(--fontDisplay);
     font-size: clamp(1.75rem, 3.5vw, 2.35rem);
-    font-weight: 700;
+    font-weight: 600;
     color: var(--colorInk);
     margin-bottom: 0.75rem;
     letter-spacing: -0.02em;
@@ -183,6 +181,7 @@ const executiveTeam = leadership.slice(2); // Mrs. Kiowa George, Divine Amadi, C
     font-size: 1.025rem;
     color: var(--colorTextMuted);
     line-height: 1.65;
+    margin-inline: auto;
   }
 
   /* 2 Founders in 1 Line */
@@ -193,18 +192,16 @@ const executiveTeam = leadership.slice(2); // Mrs. Kiowa George, Divine Amadi, C
   }
 
   .founderCard {
-    background: linear-gradient(180deg, var(--colorSurfaceElevated), var(--colorCard));
-    border: 1px solid var(--colorBorder);
+    background: var(--colorSurface);
     border-radius: var(--radiusLg);
     padding: 2.25rem;
     display: flex;
     flex-direction: column;
-    box-shadow: var(--shadowSoft);
     transition: transform 0.3s var(--easeOutExpo), box-shadow 0.3s var(--easeOutExpo);
   }
 
   .founderCard:hover {
-    transform: translateY(-4px);
+    transform: translateY(-2px);
     box-shadow: var(--shadowLift);
   }
 
@@ -230,7 +227,7 @@ const executiveTeam = leadership.slice(2); // Mrs. Kiowa George, Divine Amadi, C
     align-items: center;
     justify-content: center;
     font-size: 2rem;
-    font-weight: 800;
+    font-weight: 600;
     color: var(--colorWhite);
     font-family: var(--fontDisplay);
     border: 3px solid var(--colorBg);
@@ -252,7 +249,7 @@ const executiveTeam = leadership.slice(2); // Mrs. Kiowa George, Divine Amadi, C
     position: absolute;
     inset: -4px;
     border-radius: 50%;
-    border: 2px solid rgba(237, 53, 66, 0.35);
+    border: 2px solid rgba(26, 95, 216, 0.35);
     pointer-events: none;
   }
 
@@ -263,10 +260,8 @@ const executiveTeam = leadership.slice(2); // Mrs. Kiowa George, Divine Amadi, C
 
   .founderBadge {
     display: inline-block;
-    font-size: 0.725rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
+    font-size: 0.875rem;
+    font-weight: 600;
     color: var(--colorBrand);
     background: var(--colorBrandSoft);
     padding: 0.25rem 0.65rem;
@@ -277,7 +272,7 @@ const executiveTeam = leadership.slice(2); // Mrs. Kiowa George, Divine Amadi, C
   .founderName {
     font-family: var(--fontDisplay);
     font-size: 1.45rem;
-    font-weight: 700;
+    font-weight: 600;
     color: var(--colorInk);
     margin-bottom: 0.2rem;
     letter-spacing: -0.01em;
@@ -339,18 +334,18 @@ const executiveTeam = leadership.slice(2); // Mrs. Kiowa George, Divine Amadi, C
     padding: 0.75rem 1.25rem;
     background: var(--colorBrand);
     color: #ffffff;
-    border-radius: 8px;
+    border-radius: 999px;
     font-size: 0.9rem;
-    font-weight: 700;
+    font-weight: 600;
     text-decoration: none;
-    box-shadow: 0 4px 14px rgba(237, 53, 66, 0.2);
+    box-shadow: 0 4px 14px rgba(26, 95, 216, 0.2);
     transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
   }
 
   .btnFounderCta:hover {
     background: var(--colorBrandHover);
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(237, 53, 66, 0.3);
+    box-shadow: 0 6px 20px rgba(26, 95, 216, 0.3);
   }
 
   /* 3 Column Executive Grid */
@@ -367,18 +362,16 @@ const executiveTeam = leadership.slice(2); // Mrs. Kiowa George, Divine Amadi, C
   }
 
   .execCard {
-    background: var(--colorSurfaceElevated);
-    border: 1px solid var(--colorBorder);
+    background: var(--colorSurface);
     border-radius: var(--radiusMd);
     padding: 1.75rem;
     display: flex;
     flex-direction: column;
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
     transition: transform 0.25s ease, box-shadow 0.25s ease;
   }
 
   .execCard:hover {
-    transform: translateY(-3px);
+    transform: translateY(-2px);
     box-shadow: var(--shadowSoft);
   }
 
@@ -398,7 +391,7 @@ const executiveTeam = leadership.slice(2); // Mrs. Kiowa George, Divine Amadi, C
     align-items: center;
     justify-content: center;
     font-size: 1.5rem;
-    font-weight: 800;
+    font-weight: 600;
     color: var(--colorWhite);
     font-family: var(--fontDisplay);
     border: 3px solid var(--colorBg);
@@ -425,7 +418,7 @@ const executiveTeam = leadership.slice(2); // Mrs. Kiowa George, Divine Amadi, C
   .execName {
     font-family: var(--fontDisplay);
     font-size: 1.2rem;
-    font-weight: 700;
+    font-weight: 600;
     color: var(--colorInk);
     margin-bottom: 0.25rem;
   }
@@ -474,9 +467,9 @@ const executiveTeam = leadership.slice(2); // Mrs. Kiowa George, Divine Amadi, C
     padding: 0.6rem 0.95rem;
     background: var(--colorCard);
     border: 1px solid var(--colorBorder);
-    border-radius: 8px;
+    border-radius: 999px;
     font-size: 0.8125rem;
-    font-weight: 700;
+    font-weight: 600;
     color: var(--colorInk);
     text-decoration: none;
     transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
@@ -484,7 +477,7 @@ const executiveTeam = leadership.slice(2); // Mrs. Kiowa George, Divine Amadi, C
 
   .btnExecCta:hover {
     background: var(--colorBrandSoft);
-    border-color: rgba(237, 53, 66, 0.3);
+    border-color: rgba(26, 95, 216, 0.3);
     color: var(--colorBrand);
   }
 

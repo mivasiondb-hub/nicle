@@ -2,11 +2,11 @@
   <div class="companyInner">
     <div class="companyHeader" data-scroll-reveal>
       <span class="sectionLabel">Company</span>
-      <h2 class="sectionTitle">Nicle, Inc. builds the Nicer ecosystem</h2>
+      <h2 class="sectionTitle">Technology for positive human connection</h2>
       <p class="sectionLead">
-        AI-powered communication and social products for positive human connection. Nicle is a worldwide company, registered in the
-        USA as Nicle, Inc. (Delaware) and in Nigeria as Nicle PLC, and a subsidiary of All Things
-        Web Technology Inc. Co-founded by Mr. Highness HC and Mr. Justice Friday, Nicle, Inc. was incorporated in Delaware in November 2026.
+        Nicle, Inc. builds the Nicer ecosystem, AI-powered communication and social products for
+        positive human connection. Co-founded by Highness Chinedu and Justice Friday, it was
+        incorporated in Delaware in November 2026.
       </p>
     </div>
 
@@ -16,15 +16,15 @@
         <p class="infoText">
           Meet the founders and leaders guiding strategy, engineering, finance, delivery, and marketing.
         </p>
-        <span class="infoLink">View Team →</span>
+        <span class="infoLink">Meet the team</span>
       </a>
 
       <a href="/products" class="infoBlock" data-scroll-reveal style="--revealDelay: 0.1s">
         <h3 class="infoTitle">Platforms</h3>
         <p class="infoText">
-          Language models, productivity tools, and AI applications across the Nicer Ecosystem.
+          NicerApp, Nicer Wave and Nicer AI Plus: voice messaging, social and AI in one ecosystem.
         </p>
-        <span class="infoLink">View products →</span>
+        <span class="infoLink">View products</span>
       </a>
 
       <a href="/about" class="infoBlock" data-scroll-reveal style="--revealDelay: 0.2s">
@@ -32,7 +32,7 @@
         <p class="infoText">
           Build intelligent systems that empower people to think, create, solve problems, and accomplish more.
         </p>
-        <span class="infoLink">About Nicle →</span>
+        <span class="infoLink">About Nicle</span>
       </a>
     </div>
   </div>
@@ -40,66 +40,69 @@
 
 <style>
   .companySection {
-    padding: 5rem 2rem;
-    background: var(--colorCard);
+    padding: clamp(4rem, 8vw, 7rem) 1.5rem;
   }
 
   .companyInner {
-    max-width: 1280px;
+    max-width: 1200px;
     margin: 0 auto;
   }
 
   .companyHeader {
-    max-width: 680px;
-    margin-bottom: 3rem;
+    max-width: 820px;
+    margin: 0 auto 3.5rem;
+    text-align: center;
+  }
+
+  .companyHeader .sectionLead {
+    max-width: 720px;
+    margin: 0 auto;
+    font-size: clamp(1.05rem, 2vw, 1.25rem);
   }
 
   .companyGrid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1.25rem;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
   }
 
   .infoBlock {
-    display: block;
+    display: flex;
+    flex-direction: column;
     padding: 2rem;
     background: var(--colorSurface);
-    border-radius: var(--radiusMd);
-    border: 1px solid var(--colorBorder);
-    transition:
-      transform 0.45s var(--easeOutExpo),
-      box-shadow 0.45s ease,
-      border-color 0.35s ease,
-      background 0.35s ease;
+    border-radius: var(--radiusLg);
   }
 
   .infoBlock:hover {
-    transform: translateY(-6px);
-    background: var(--colorCard);
-    box-shadow: var(--shadowSoft);
-    border-color: rgba(237, 53, 66, 0.18);
+    background: var(--colorSurfaceElevated);
   }
 
   .infoTitle {
-    font-size: 1.2rem;
-    margin-bottom: 0.7rem;
+    margin-bottom: 0.6rem;
+    font-size: 1.4rem;
+    font-weight: 500;
   }
 
   .infoText {
-    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
     color: var(--colorTextMuted);
-    margin-bottom: 1.1rem;
   }
 
   .infoLink {
-    font-size: 0.875rem;
-    font-weight: 700;
+    margin-top: auto;
+    font-weight: 600;
     color: var(--colorBrand);
+  }
+
+  .infoBlock:hover .infoLink {
+    text-decoration: underline;
+    text-underline-offset: 4px;
   }
 
   @media (max-width: 900px) {
     .companyGrid {
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
     }
   }
 </style>

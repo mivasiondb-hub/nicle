@@ -31,8 +31,8 @@ import { newsItems } from '../data/site';
           <time>{newsItems[0].date}</time>
           <h2>{newsItems[0].title}</h2>
           <p>{newsItems[0].excerpt}</p>
-          <a href="/products#niceraiplus" class="btnGhost">
-            Learn about Nicer AI Plus
+          <a href="/about" class="btnGhost">
+            Learn about Nicle, Inc.
             <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
               <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
             </svg>
@@ -64,7 +64,7 @@ import { newsItems } from '../data/site';
         <p>Follow Nicle across products, AI research, and global expansion.</p>
         <div class="newsletterActions">
           <a href="/about" class="btnOutline">About Nicle</a>
-          <a href="/about" class="btnPrimary">About Nicle</a>
+          <a href="/download" class="btnPrimary">Get the apps</a>
         </div>
       </div>
     </section>
@@ -93,49 +93,40 @@ import { newsItems } from '../data/site';
     top: calc(var(--headerHeight) + 1.5rem);
     padding: 2.5rem;
     border-radius: var(--radiusLg);
-    background: linear-gradient(155deg, #0e1420, #1c1220 55%, #2a1018);
-    color: white;
+    background: var(--colorBrandSoft);
     min-height: 420px;
     display: flex;
     flex-direction: column;
-    box-shadow: var(--shadowLift);
   }
 
   .featuredNews .newsCategory {
-    color: #ff8a96;
-    background: rgba(237, 53, 66, 0.18);
+    align-self: flex-start;
+    background: var(--colorWhite);
   }
 
   .featuredNews time {
     display: block;
     margin: 1rem 0 0.75rem;
     font-size: 0.85rem;
-    color: rgba(255, 255, 255, 0.5);
+    color: var(--colorText);
   }
 
   .featuredNews h2 {
-    color: white;
     font-size: clamp(1.6rem, 3vw, 2.2rem);
     margin-bottom: 1rem;
   }
 
   .featuredNews p {
-    color: rgba(255, 255, 255, 0.7);
+    color: var(--colorText);
     margin-bottom: 1.5rem;
     flex: 1;
-  }
-
-  .featuredNews .btnGhost {
-    color: white;
   }
 
   .newsCategory {
     display: inline-block;
     padding: 0.3rem 0.7rem;
-    font-size: 0.7rem;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+    font-size: 0.875rem;
+    font-weight: 600;
     color: var(--colorBrand);
     background: var(--colorBrandSoft);
     border-radius: 999px;
@@ -160,9 +151,9 @@ import { newsItems } from '../data/site';
   }
 
   .newsItem:hover {
-    transform: translateY(-4px);
+    transform: translateY(-2px);
     background: var(--colorCard);
-    border-color: rgba(237, 53, 66, 0.18);
+    border-color: rgba(26, 95, 216, 0.18);
     box-shadow: var(--shadowSoft);
   }
 
@@ -196,7 +187,7 @@ import { newsItems } from '../data/site';
     margin-right: auto;
     border-radius: var(--radiusLg);
     overflow: hidden;
-    background: linear-gradient(135deg, #0e1420, #ED3542);
+    background: var(--colorSurface);
   }
 
   .newsletterInner {
@@ -205,13 +196,12 @@ import { newsItems } from '../data/site';
   }
 
   .newsletterInner h2 {
-    color: white;
     font-size: clamp(1.6rem, 3vw, 2.2rem);
     margin-bottom: 0.65rem;
   }
 
   .newsletterInner p {
-    color: rgba(255, 255, 255, 0.75);
+    color: var(--colorText);
     margin-bottom: 1.5rem;
   }
 

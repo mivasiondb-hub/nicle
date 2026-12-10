@@ -6,7 +6,7 @@ export const siteName = 'Nicle, Inc.';
 export const defaultSeo = {
   title: 'Nicle, Inc. | AI Software, Social Platforms & the Nicer Ecosystem',
   description:
-    'Nicle, Inc. builds the Nicer ecosystem: AI-powered communication and social products for positive human connection.',
+    'Nicle, Inc. builds the Nicer ecosystem, AI-powered communication and social products for positive human connection. Co-founded by Highness Chinedu and Justice Friday, it was incorporated in Delaware in November 2026.',
   image: '/og-default.png',
   imageAlt: 'Nicle, Inc. — building the future of artificial intelligence and human connection',
   type: 'website' as const,
@@ -23,11 +23,6 @@ export const organizationSchema = {
       '@type': 'PropertyValue',
       propertyID: 'Delaware Division of Corporations File Number',
       value: '10843843',
-    },
-    {
-      '@type': 'PropertyValue',
-      propertyID: 'CAC RC Number (Nigeria), Nicle PLC',
-      value: '9906392',
     },
   ],
   address: [
@@ -47,18 +42,9 @@ export const organizationSchema = {
   url: siteUrl,
   logo: `${siteUrl}/nicle-n-512.png`,
   foundingDate: '2026-11-17',
-  parentOrganization: {
-    '@type': 'Organization',
-    name: 'All Things Web Technology Inc.',
-    foundingDate: '2019-07-05',
-    founder: {
-      '@type': 'Person',
-      name: 'Mr. Highness HC',
-    },
-  },
   founder: [
-    { '@type': 'Person', name: 'Mr. Highness HC' },
-    { '@type': 'Person', name: 'Mr. Justice Friday' },
+    { '@type': 'Person', name: 'Highness Chinedu' },
+    { '@type': 'Person', name: 'Justice Friday' },
   ],
   sameAs: [],
   description: defaultSeo.description,

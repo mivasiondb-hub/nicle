@@ -91,7 +91,7 @@ const apps = [
               <p class="dlIncluded">Included in NicerApp and Nicer Wave</p>
             )}
 
-            <a href={app.page} class="dlMore">Learn more about {app.name} →</a>
+            <a href={app.page} class="dlMore">Learn more about {app.name}</a>
           </article>
         ))}
       </div>
@@ -124,8 +124,7 @@ const apps = [
     gap: 1rem;
     padding: 1.6rem;
     border-radius: var(--radiusLg);
-    border: 1px solid var(--colorBorder);
-    background: var(--colorCard);
+    background: var(--colorSurface);
   }
 
   .dlHead {
@@ -139,7 +138,6 @@ const apps = [
     height: 56px;
     border-radius: 14px;
     flex: none;
-    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.1);
   }
 
   .dlName {
@@ -170,15 +168,14 @@ const apps = [
     padding: 0.65rem 1rem;
     border-radius: 14px;
     color: var(--colorInk);
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: var(--colorWhite);
+    border: 1px solid var(--colorBorderStrong);
     transition: background 0.25s ease, border-color 0.25s ease, transform 0.3s var(--easeOutExpo);
   }
 
   .dlStore:hover {
-    background: rgba(255, 255, 255, 0.1);
-    border-color: rgba(255, 255, 255, 0.3);
-    transform: translateY(-2px);
+    background: var(--colorBrandSoft);
+    border-color: var(--colorBrand);
   }
 
   .dlStoreText {
@@ -193,22 +190,23 @@ const apps = [
 
   .dlBig {
     font-size: 1rem;
-    font-weight: 700;
+    font-weight: 600;
   }
 
   .dlIncluded {
     padding: 0.8rem 1rem;
     border-radius: 14px;
-    border: 1px dashed rgba(255, 255, 255, 0.18);
+    border: 1px dashed var(--colorBorderStrong);
     color: var(--colorText);
     font-size: 0.9rem;
   }
 
   .dlMore {
     margin-top: auto;
+    padding: 0.25rem 0;
     font-size: 0.9rem;
     font-weight: 600;
-    color: var(--colorInk);
+    color: var(--colorBrand);
   }
 
   .dlMore:hover {

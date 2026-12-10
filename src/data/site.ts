@@ -39,7 +39,7 @@ export const newsItems = [
     date: 'November 2026',
     title: 'Nicle, Inc. incorporates in Delaware',
     excerpt:
-      'Nicle, Inc. filed its Certificate of Incorporation with the Delaware Division of Corporations on 17 November 2026 (file number 10843843), joining Nicle PLC, registered in Nigeria.',
+      'Nicle, Inc. filed its Certificate of Incorporation with the Delaware Division of Corporations on 17 November 2026 (file number 10843843).',
     category: 'Company',
   },
   {
@@ -73,6 +73,6 @@ export const values = [
   },
   {
     title: 'Global ambition',
-    text: 'Registered in the USA (Nicle, Inc., Delaware) and Nigeria (Nicle PLC), headquartered in Ontario, with branches across Africa and Australia, serving communities worldwide.',
+    text: 'Incorporated in Delaware, USA, headquartered in Ontario, with branches across Africa and Australia, serving communities worldwide.',
   },
 ];

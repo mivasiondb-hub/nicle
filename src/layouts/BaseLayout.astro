@@ -1,6 +1,5 @@
 ---
 import { siteUrl, siteName, defaultSeo, organizationSchema, websiteSchema } from '../data/seo';
-import Snowfall from '../components/Snowfall.astro';
 
 interface Props {
   title?: string;
@@ -24,7 +23,7 @@ const {
   type = defaultSeo.type,
   canonical,
   noindex = false,
-  keywords = 'Nicle, Inc., Nicer Wave, NicerApp, Nicer AI Plus, AI software, social network, All Things Web Technology',
+  keywords = 'Nicle, Inc., Nicer Wave, NicerApp, Nicer AI Plus, AI software, social network',
   jsonLd = [],
 } = Astro.props;
 
@@ -57,8 +56,8 @@ const structuredData = [
     <meta name="robots" content={noindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'} />
     <meta name="googlebot" content={noindex ? 'noindex, nofollow' : 'index, follow'} />
     <meta name="bingbot" content={noindex ? 'noindex, nofollow' : 'index, follow'} />
-    <meta name="theme-color" content="#06070b" />
-    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="color-scheme" content="light" />
     <meta name="format-detection" content="telephone=no" />
     <link rel="canonical" href={canonicalUrl} />
     <link rel="icon" href="/favicon.ico?v=n2" sizes="16x16 32x32 48x48" />
@@ -97,12 +96,7 @@ const structuredData = [
     <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
   </head>
   <body>
-    <div class="ambientBackdrop" aria-hidden="true"></div>
-    <div class="cursorGlow" data-cursor-glow aria-hidden="true"></div>
-    <div class="grainOverlay" aria-hidden="true"></div>
-    <div class="scrollProgress" data-scroll-progress aria-hidden="true"></div>
     <slot />
-    <Snowfall />
     {import.meta.env.PROD && (
       <script is:inline>
         if ('serviceWorker' in navigator) {

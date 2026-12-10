@@ -24,29 +24,7 @@ const registries = [
     alt: 'Delaware Secretary of State certificate for the Certificate of Incorporation of Nicle, Inc., filed 17 November 2026',
     caption: 'Seal, signature and authentication details are hidden for security.',
   },
-  {
-    id: 'nigeria',
-    label: 'Registered in Nigeria',
-    title: 'Nicle PLC, incorporated in Nigeria',
-    lead: 'Nicle PLC is registered with the Corporate Affairs Commission (CAC) of Nigeria as a public company limited by shares under the Companies and Allied Matters Act 2020.',
-    facts: [] as { label: string; value: string }[],
-    image: '/images/nicle-plc-certificate.webp',
-    width: 698,
-    height: 808,
-    alt: 'Nicle PLC certificate of incorporation from the Corporate Affairs Commission, company registration number 9906392',
-    caption: 'Signature, QR code and tax details are hidden for security.',
-  },
 ];
-
-const registryFacts = [
-  { label: 'Legal name', value: 'Nicle PLC' },
-  { label: 'RC number', value: '9906392' },
-  { label: 'Company type', value: 'Public company limited by shares' },
-  { label: 'Incorporated', value: '2 October 2026' },
-  { label: 'Registered with', value: 'Corporate Affairs Commission, Nigeria' },
-  { label: 'Registered office', value: 'Port Harcourt, Nigeria' },
-];
-registries[1].facts = registryFacts;
 
 const principles = [
   {
@@ -65,14 +43,14 @@ const principles = [
 
 const leaders = [
   {
-    name: 'Mr. Highness HC',
+    name: 'Highness Chinedu',
     role: 'Founder & Chief Executive Officer',
-    text: 'Founder and CEO of both All Things Web Technology Inc. and Nicle, Inc. He leads strategic vision, product direction, and engineering, remaining actively involved in design and development as a self-taught full-stack developer who began coding at age 14.',
+    text: 'Co-founder and CEO of Nicle, Inc. He leads strategic vision, product direction, and engineering, remaining actively involved in design and development as a self-taught full-stack developer who began coding at age 14.',
   },
   {
-    name: 'Mr. Justice Friday',
+    name: 'Justice Friday',
     role: 'Co-Founder, Manager & Software Engineer',
-    text: 'Co-Founder of Nicle, Inc. and Manager of All Things Web Technology Inc. He partners with the CEO on product development, software engineering, and technical strategy, helping shape Nicle’s growing portfolio.',
+    text: 'Co-Founder and Manager of Nicle, Inc. He partners with the CEO on product development, software engineering, and technical strategy, helping shape Nicle’s growing portfolio.',
   },
   {
     name: 'Mrs. Kiowa Assing George',
@@ -82,7 +60,7 @@ const leaders = [
   {
     name: 'Divine Amadi',
     role: 'Project Manager & Software Engineer',
-    text: 'Coordinates product execution across Nicle, Inc. and All Things Web Technology Inc. while contributing to software engineering initiatives that drive innovation.',
+    text: 'Coordinates product execution across Nicle, Inc. while contributing to software engineering initiatives that drive innovation.',
   },
   {
     name: 'Confidence G. Nwigwe Oluebubechi',
@@ -94,28 +72,28 @@ const leaders = [
 
 <BaseLayout
   title="About Nicle, Inc. | Building the Future of Artificial Intelligence"
-  description="Nicle, Inc. builds NicerApp, Nicer Wave and Nicer AI Plus. Nicle, Inc. was incorporated in Delaware in November 2026, co-founded by Mr. Highness HC and Mr. Justice Friday; Nicle PLC is registered in Nigeria. A subsidiary of All Things Web Technology Inc."
+  description="Nicle, Inc. builds the Nicer ecosystem, AI-powered communication and social products for positive human connection. Co-founded by Highness Chinedu and Justice Friday, it was incorporated in Delaware in November 2026."
   activeNav="about"
   image="/og-default.png"
   canonical="/about"
-  keywords="About Nicle, Inc., All Things Web Technology, Highness HC, Justice Friday, Nicer Ecosystem, AI company"
+  keywords="About Nicle, Inc., Highness Chinedu, Highness HC, Justice Friday, Nicer Ecosystem, AI company"
 >
   <Header active="about" />
   <main>
     <PageHero
       label="About Nicle"
       title='Building the future of <span class="accent">artificial intelligence</span>'
-      subtitle="Nicle is a worldwide artificial intelligence and software company, registered in the USA and Nigeria, creating next-generation AI models and intelligent software for individuals, businesses, and developers around the world."
+      subtitle="Nicle is a worldwide artificial intelligence and software company, registered in the USA, creating next-generation AI models and intelligent software for individuals, businesses, and developers around the world."
       primaryCta={{ label: 'View products', href: '/products' }}
       secondaryCta={{ label: 'Meet the team', href: '/team' }}
     />
 
     <section class="introSection">
       <div class="introInner" data-scroll-reveal>
-        <p>
-          <strong>Nicle, Inc.</strong> builds three products, NicerApp, Nicer Wave and Nicer AI Plus,
-          that together form the <strong>Nicer Ecosystem</strong>. Nicle is a subsidiary of
-          <strong>All Things Web Technology Inc.</strong>
+        <p class="introLead">
+          Nicle, Inc. builds the Nicer ecosystem, AI-powered communication and social products for
+          positive human connection. Co-founded by Highness Chinedu and Justice Friday, it was
+          incorporated in Delaware in November 2026.
         </p>
         <p>
           Founded with a vision of making advanced artificial intelligence more capable, accessible,
@@ -134,36 +112,32 @@ const leaders = [
       <div class="storyGrid">
         <div class="storyCopy" data-scroll-reveal="left">
           <span class="sectionLabel">Our story</span>
-          <h2 class="sectionTitle">Nicle, Inc.</h2>
+          <h2 class="sectionTitle">Three products, one ecosystem</h2>
           <p>
-            <strong>Nicle, Inc.</strong> was incorporated in Delaware in <strong>November 2026</strong>
-            and co-founded by <strong>Mr. Highness HC</strong> and <strong>Mr. Justice Friday</strong>.
-            It builds proprietary AI models, voice messaging and social platforms for people worldwide.
+            We build NicerApp for AI voice messaging, Nicer Wave for social, and Nicer AI Plus, our
+            own AI assistant. Together they form the Nicer ecosystem, used by people who want
+            technology that brings them closer.
           </p>
-          <p>
-            Nicle is a wholly owned subsidiary of <strong>All Things Web Technology Inc.</strong>, a
-            technology company founded on July 5, 2019 by Mr. Highness HC.
-          </p>
+          <a href="/products" class="btnOutline">View products</a>
         </div>
-        <div class="storyVisual" data-scroll-reveal="right">
-          <div class="visualCard">
-            <div class="visualGlow"></div>
-            <div class="visualStat">
-              <span class="big">2026</span>
-              <span class="small">Nicle, Inc. incorporated in Delaware, co-founded by Mr. Highness HC &amp; Mr. Justice Friday</span>
-            </div>
-            <div class="visualRow">
-              <div>
-                <strong>Parent</strong>
-                <span>All Things Web Technology Inc.</span>
-              </div>
-              <div>
-                <strong>Parent founded</strong>
-                <span>July 5, 2019</span>
-              </div>
-            </div>
+        <dl class="glance" data-scroll-reveal="right">
+          <div>
+            <dt>Incorporated</dt>
+            <dd>November 2026, Delaware</dd>
           </div>
-        </div>
+          <div>
+            <dt>Co-founders</dt>
+            <dd>Highness Chinedu and Justice Friday</dd>
+          </div>
+          <div>
+            <dt>Products</dt>
+            <dd>NicerApp, Nicer Wave and Nicer AI Plus</dd>
+          </div>
+          <div>
+            <dt>Registered in</dt>
+            <dd>Delaware, USA</dd>
+          </div>
+        </dl>
       </div>
     </section>
 
@@ -186,7 +160,6 @@ const leaders = [
         <div class="principlesGrid">
           {principles.map((item, i) => (
             <article class="principleCard" data-scroll-reveal style={`--revealDelay: ${i * 0.08}s`}>
-              <span class="principleIndex">0{i + 1}</span>
               <h3>{item.title}</h3>
               <p>{item.text}</p>
             </article>
@@ -213,69 +186,16 @@ const leaders = [
       </div>
     </section>
 
-    <section class="orgSection">
-      <div class="orgInner">
-        <div class="orgHeader" data-scroll-reveal>
-          <span class="sectionLabel">Structure</span>
-          <h2 class="sectionTitle">How Nicle fits in the holding company</h2>
-        </div>
-
-        <div class="orgTree">
-          <div class="orgNode parentNode" data-scroll-reveal>
-            <span class="nodeLabel">Parent</span>
-            <h3>All Things Web Technology Inc.</h3>
-            <p>
-              Technology company founded on July 5, 2019 by Mr. Highness HC, managing Nicle’s
-              long-term ventures and core internet services.
-            </p>
-          </div>
-
-          <div class="orgConnector" aria-hidden="true" data-scroll-reveal>
-            <span class="powerRail"></span>
-            <span class="powerGlow"></span>
-            <span class="powerBolt"></span>
-            <span class="powerSpark sparkA"></span>
-            <span class="powerSpark sparkB"></span>
-            <span class="powerSpark sparkC"></span>
-          </div>
-
-          <div class="orgNode childNode" data-scroll-reveal style="--revealDelay: 0.12s">
-            <span class="nodeLabel">Subsidiary</span>
-            <h3>Nicle, Inc.</h3>
-            <p>
-              Incorporated in Delaware in November 2026, co-founded by Mr. Highness HC and Mr.
-              Justice Friday. Builds NicerApp, Nicer Wave and Nicer AI Plus.
-            </p>
-          </div>
-        </div>
-
-        <div class="factGrid">
-          {[
-            { label: 'Nicle, Inc. incorporated', value: 'November 2026, Delaware' },
-            { label: 'Parent founded', value: 'July 5, 2019' },
-            { label: 'Ecosystem', value: 'Nicer Ecosystem' },
-            { label: 'Approach', value: 'Built in-house' },
-          ].map((fact, i) => (
-            <div class="factCard" data-scroll-reveal style={`--revealDelay: ${i * 0.08}s`}>
-              <span>{fact.label}</span>
-              <strong>{fact.value}</strong>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-
     <section class="registrySection" id="registration">
       <div class="registryIntro" data-scroll-reveal>
         <span class="sectionLabel">A worldwide company</span>
-        <h2 class="sectionTitle">Registered in the USA and Nigeria, built for the world</h2>
+        <h2 class="sectionTitle">Registered in the USA, built for the world</h2>
         <p class="registryLead">
-          Nicle is two registered companies: Nicle, Inc. in Delaware, USA, and Nicle PLC in Nigeria.
-          Together they build the Nicer ecosystem for people everywhere.
+          Nicle, Inc. is incorporated in Delaware, USA, and builds the Nicer ecosystem for people
+          everywhere.
         </p>
         <ul class="registryFlags">
           <li><svg class="flag" width="20" height="14" viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="14" fill="#fff"/><rect y="0.00" width="20" height="1.08" fill="#b22234"/><rect y="2.15" width="20" height="1.08" fill="#b22234"/><rect y="4.31" width="20" height="1.08" fill="#b22234"/><rect y="6.46" width="20" height="1.08" fill="#b22234"/><rect y="8.62" width="20" height="1.08" fill="#b22234"/><rect y="10.77" width="20" height="1.08" fill="#b22234"/><rect y="12.92" width="20" height="1.08" fill="#b22234"/><rect width="8.5" height="7.54" fill="#3c3b6e"/></svg> Nicle, Inc. · Delaware, USA</li>
-          <li><svg class="flag" width="20" height="14" viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="14" fill="#fff"/><rect width="6.67" height="14" fill="#008751"/><rect x="13.33" width="6.67" height="14" fill="#008751"/></svg> Nicle PLC · Port Harcourt, Nigeria</li>
           <li><span aria-hidden="true">🌍</span> Serving users worldwide</li>
         </ul>
       </div>
@@ -296,22 +216,16 @@ const leaders = [
           </div>
 
           <div class="registryVisual" data-scroll-reveal={i % 2 === 1 ? 'left' : 'right'}>
-            <div class="certStage">
-              <span class="certGhost ghostA" aria-hidden="true"></span>
-              <span class="certGhost ghostB" aria-hidden="true"></span>
-              <span class="certGhost ghostC" aria-hidden="true"></span>
-              <figure class="certFrame">
-                <img
-                  src={reg.image}
-                  width={reg.width}
-                  height={reg.height}
-                  alt={reg.alt}
-                  loading="lazy"
-                  decoding="async"
-                />
-                <span class="certScan" aria-hidden="true"></span>
-              </figure>
-            </div>
+            <figure class="certFrame">
+              <img
+                src={reg.image}
+                width={reg.width}
+                height={reg.height}
+                alt={reg.alt}
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
             <p class="certCaption">{reg.caption}</p>
           </div>
         </div>
@@ -378,12 +292,6 @@ const leaders = [
           </p>
           <a href="/products" class="btnPrimary">Explore the Nicer Ecosystem</a>
         </div>
-        <div class="presenceMap" data-scroll-reveal="right">
-          <div class="mapCopy">
-            <strong>Welcome to Nicle, Inc.</strong>
-            <span>Where intelligence meets innovation.</span>
-          </div>
-        </div>
       </div>
     </section>
   </main>
@@ -393,35 +301,48 @@ const leaders = [
 
 <style>
   .introSection {
-    padding: 3rem 2rem 4rem;
-    background: var(--colorCard);
+    padding: 0 1.5rem clamp(3.5rem, 7vw, 6rem);
   }
 
   .introInner {
-    max-width: 760px;
+    max-width: 800px;
     margin: 0 auto;
   }
 
   .introInner p {
-    color: var(--colorTextMuted);
-    font-size: 1.05rem;
-    margin-bottom: 1.1rem;
+    margin-bottom: 1.25rem;
+    font-size: 1.0625rem;
     line-height: 1.75;
+    color: var(--colorTextMuted);
   }
 
-  .introInner strong {
+  .introInner .introLead {
+    margin-bottom: 2rem;
+    font-size: clamp(1.3rem, 2.8vw, 1.75rem);
+    line-height: 1.5;
+    letter-spacing: -0.015em;
     color: var(--colorInk);
-    font-weight: 700;
   }
 
-  .storySection {
-    padding: 5rem 2rem;
+  .storySection,
+  .missionSection,
+  .independenceSection,
+  .registrySection,
+  .leadershipSection,
+  .cultureSection,
+  .presenceSection {
+    padding: clamp(4rem, 8vw, 6.5rem) 1.5rem;
+  }
+
+  .storySection,
+  .independenceSection,
+  .leadershipSection {
     background: var(--colorSurface);
   }
 
   .storyGrid {
     display: grid;
-    grid-template-columns: 1.1fr 0.9fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     gap: 4rem;
     align-items: center;
     max-width: 1200px;
@@ -429,544 +350,116 @@ const leaders = [
   }
 
   .storyCopy p {
-    margin-bottom: 1.1rem;
+    margin-bottom: 1.75rem;
+    font-size: 1.0625rem;
+    line-height: 1.7;
     color: var(--colorTextMuted);
-    font-size: 1.05rem;
   }
 
-  .storyCopy strong {
+  .glance {
+    padding: 0.75rem 2rem;
+    background: var(--colorCard);
+    border-radius: var(--radiusLg);
+  }
+
+  .glance div {
+    padding: 1.25rem 0;
+  }
+
+  .glance div + div {
+    border-top: 1px solid var(--colorBorder);
+  }
+
+  .glance dt {
+    font-size: 0.9rem;
+    color: var(--colorTextMuted);
+  }
+
+  .glance dd {
+    font-size: 1.15rem;
+    font-weight: 500;
     color: var(--colorInk);
   }
 
-  .storyVisual {
-    perspective: 900px;
-  }
-
-  .visualCard {
-    position: relative;
-    padding: 2.5rem;
-    border-radius: var(--radiusLg);
-    background: linear-gradient(160deg, #10141f, #1a2233);
-    color: white;
-    overflow: hidden;
-    box-shadow: var(--shadowLift);
-    transform-origin: center center;
-    animation:
-      cardFloat 4.5s ease-in-out infinite,
-      cardShake 7s ease-in-out infinite;
-    will-change: transform;
-  }
-
-  .visualCard:hover {
-    animation-play-state: paused;
-    transform: translateY(-6px) rotateX(2deg) scale(1.02);
-    box-shadow:
-      0 24px 48px rgba(16, 20, 31, 0.35),
-      0 0 40px rgba(237, 53, 66, 0.18);
-    transition: transform 0.45s var(--easeOutExpo), box-shadow 0.45s ease;
-  }
-
-  .visualGlow {
-    position: absolute;
-    top: -40%;
-    right: -20%;
-    width: 260px;
-    height: 260px;
-    background: radial-gradient(circle, rgba(237, 53, 66, 0.35), transparent 70%);
-    filter: blur(20px);
-    animation: glowPulse 3.2s ease-in-out infinite;
-  }
-
-  .visualStat {
-    position: relative;
-    margin-bottom: 2rem;
-  }
-
-  .big {
-    display: block;
-    font-family: var(--fontDisplay);
-    font-size: 4rem;
-    font-weight: 800;
-    line-height: 1;
-    background: linear-gradient(120deg, #fff, #ED3542);
-    background-clip: text;
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    animation: yearPulse 3.8s ease-in-out infinite;
-  }
-
-  @keyframes cardFloat {
-    0%,
-    100% {
-      transform: translateY(0) rotate(-0.4deg);
-    }
-    50% {
-      transform: translateY(-14px) rotate(0.6deg);
-    }
-  }
-
-  @keyframes cardShake {
-    0%,
-    82%,
-    100% {
-      translate: 0 0;
-    }
-    84% {
-      translate: -3px 1px;
-    }
-    86% {
-      translate: 4px -2px;
-    }
-    88% {
-      translate: -2px 2px;
-    }
-    90% {
-      translate: 3px 0;
-    }
-    92% {
-      translate: -1px -1px;
-    }
-    94% {
-      translate: 0 0;
-    }
-  }
-
-  @keyframes glowPulse {
-    0%,
-    100% {
-      opacity: 0.7;
-      transform: scale(1);
-    }
-    50% {
-      opacity: 1;
-      transform: scale(1.12);
-    }
-  }
-
-  @keyframes yearPulse {
-    0%,
-    100% {
-      filter: brightness(1);
-      letter-spacing: 0;
-    }
-    50% {
-      filter: brightness(1.15);
-      letter-spacing: 0.02em;
-    }
-  }
-
-  .small {
-    display: block;
-    margin-top: 0.5rem;
-    color: rgba(255, 255, 255, 0.6);
-    font-size: 0.9rem;
-  }
-
-  .visualRow {
-    position: relative;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1.25rem;
-    padding-top: 1.5rem;
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
-  }
-
-  .visualRow strong {
-    display: block;
-    font-size: 0.7rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: rgba(255, 255, 255, 0.45);
-    margin-bottom: 0.3rem;
-  }
-
-  .visualRow span {
-    font-size: 0.9rem;
-    color: rgba(255, 255, 255, 0.88);
-  }
-
-  .missionSection {
-    padding: 5rem 2rem;
-    background: var(--colorCard);
-  }
-
-  .missionInner {
+  .missionInner,
+  .leadershipInner {
     max-width: 1200px;
     margin: 0 auto;
   }
 
-  .missionHeader {
+  .missionHeader,
+  .leadershipHeader {
     max-width: 760px;
-    margin-bottom: 2.5rem;
+    margin: 0 auto 3rem;
+    text-align: center;
+  }
+
+  .leadershipHeader .sectionLead {
+    margin: 0 auto;
   }
 
   .missionHeader p {
-    color: var(--colorTextMuted);
     margin-bottom: 1rem;
-    font-size: 1.05rem;
+    font-size: 1.0625rem;
+    line-height: 1.7;
+    color: var(--colorTextMuted);
   }
 
-  .missionNote {
-    margin-top: 1.5rem !important;
+  .missionHeader .missionNote {
+    margin-top: 1.5rem;
     font-weight: 600;
-    color: var(--colorInk) !important;
+    color: var(--colorInk);
   }
 
   .principlesGrid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1.25rem;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
   }
 
   .principleCard {
     padding: 2rem;
     background: var(--colorSurface);
-    border: 1px solid var(--colorBorder);
-    border-radius: var(--radiusMd);
-    transition:
-      transform 0.45s var(--easeOutExpo),
-      box-shadow 0.45s ease,
-      border-color 0.35s ease;
-  }
-
-  .principleCard:hover {
-    transform: translateY(-6px);
-    box-shadow: var(--shadowSoft);
-    border-color: rgba(237, 53, 66, 0.2);
-    background: var(--colorCard);
-  }
-
-  .principleIndex {
-    display: block;
-    font-family: var(--fontDisplay);
-    font-size: 0.85rem;
-    font-weight: 700;
-    color: var(--colorBrand);
-    margin-bottom: 0.85rem;
+    border-radius: var(--radiusLg);
   }
 
   .principleCard h3 {
-    font-size: 1.25rem;
-    margin-bottom: 0.65rem;
+    margin-bottom: 0.6rem;
+    font-size: 1.4rem;
+    font-weight: 500;
   }
 
   .principleCard p {
     color: var(--colorTextMuted);
-    font-size: 0.95rem;
   }
 
-  .independenceSection {
-    padding: 5rem 2rem;
-    background: var(--colorSurface);
-  }
-
-  .independenceInner {
-    max-width: 760px;
+  .independenceInner,
+  .cultureInner,
+  .presenceInner {
+    max-width: 800px;
     margin: 0 auto;
+    text-align: center;
   }
 
-  .independenceInner p {
-    color: var(--colorTextMuted);
-    font-size: 1.05rem;
+  .independenceInner p,
+  .cultureInner p,
+  .presenceInner p {
     margin-bottom: 1.1rem;
-  }
-
-  .orgSection {
-    padding: 5rem 2rem;
-    background: var(--colorCard);
-  }
-
-  .orgInner {
-    max-width: 1000px;
-    margin: 0 auto;
-  }
-
-  .orgHeader {
-    text-align: center;
-    margin-bottom: 3rem;
-  }
-
-  .orgHeader .sectionTitle {
-    max-width: 560px;
-    margin-left: auto;
-    margin-right: auto;
-  }
-
-  .orgTree {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0;
-    margin-bottom: 2.5rem;
-  }
-
-  .orgNode {
-    width: min(100%, 520px);
-    padding: 1.75rem;
-    border-radius: var(--radiusMd);
-    background: var(--colorSurface);
-    border: 1px solid var(--colorBorder);
-    text-align: center;
-    transition: transform 0.4s var(--easeOutExpo), box-shadow 0.4s ease;
-  }
-
-  .orgNode:hover {
-    transform: translateY(-4px);
-    box-shadow: var(--shadowSoft);
-  }
-
-  .parentNode {
-    border-color: rgba(91, 124, 250, 0.25);
-    position: relative;
-  }
-
-  .parentNode::after {
-    content: '';
-    position: absolute;
-    left: 50%;
-    bottom: -2px;
-    width: 10px;
-    height: 10px;
-    margin-left: -5px;
-    border-radius: 50%;
-    background: #5b7cfa;
-    box-shadow: 0 0 12px rgba(91, 124, 250, 0.8);
-    z-index: 2;
-  }
-
-  .childNode {
-    border-color: rgba(237, 53, 66, 0.25);
-    position: relative;
-    animation: childCharge 2.4s ease-in-out infinite;
-  }
-
-  .childNode::before {
-    content: '';
-    position: absolute;
-    left: 50%;
-    top: -2px;
-    width: 10px;
-    height: 10px;
-    margin-left: -5px;
-    border-radius: 50%;
-    background: #ED3542;
-    box-shadow: 0 0 12px rgba(237, 53, 66, 0.85);
-    z-index: 2;
-  }
-
-  @keyframes childCharge {
-    0%, 70%, 100% {
-      box-shadow: 0 0 0 rgba(237, 53, 66, 0);
-    }
-    82% {
-      box-shadow: 0 0 28px rgba(237, 53, 66, 0.28);
-    }
-  }
-
-  .nodeLabel {
-    display: inline-block;
-    margin-bottom: 0.5rem;
-    font-size: 0.7rem;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--colorBrand);
-  }
-
-  .orgNode h3 {
-    font-size: 1.25rem;
-    margin-bottom: 0.5rem;
-  }
-
-  .orgNode p {
-    font-size: 0.92rem;
+    font-size: 1.0625rem;
+    line-height: 1.7;
     color: var(--colorTextMuted);
   }
 
-  .orgConnector {
-    position: relative;
-    width: 28px;
-    height: 72px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: visible;
+  .presenceSection {
+    background: var(--colorBrandSoft);
   }
 
-  .powerRail {
-    position: absolute;
-    left: 50%;
-    top: 0;
-    bottom: 0;
-    width: 3px;
-    margin-left: -1.5px;
-    border-radius: 999px;
-    background: linear-gradient(180deg, #5b7cfa 0%, #7c5cfc 45%, #ED3542 100%);
-    box-shadow:
-      0 0 10px rgba(91, 124, 250, 0.45),
-      0 0 18px rgba(237, 53, 66, 0.25);
-  }
-
-  .powerGlow {
-    position: absolute;
-    left: 50%;
-    top: 0;
-    width: 18px;
-    height: 100%;
-    margin-left: -9px;
-    background: linear-gradient(
-      180deg,
-      rgba(91, 124, 250, 0.35),
-      rgba(124, 92, 252, 0.18),
-      rgba(237, 53, 66, 0.35)
-    );
-    filter: blur(8px);
-    opacity: 0.7;
-    animation: powerPulse 2.4s ease-in-out infinite;
-  }
-
-  .powerBolt {
-    position: absolute;
-    left: 50%;
-    top: -8%;
-    width: 8px;
-    height: 22px;
-    margin-left: -4px;
-    border-radius: 999px;
-    background: linear-gradient(180deg, #ffffff 0%, #8ec5ff 30%, #c4b5fd 55%, #ED3542 100%);
-    box-shadow:
-      0 0 12px rgba(255, 255, 255, 0.95),
-      0 0 22px rgba(91, 124, 250, 0.9),
-      0 0 34px rgba(237, 53, 66, 0.65);
-    animation: powerTravel 2.4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
-  }
-
-  .powerSpark {
-    position: absolute;
-    left: 50%;
-    width: 4px;
-    height: 4px;
-    margin-left: -2px;
-    border-radius: 50%;
-    background: var(--colorCard);
-    box-shadow: 0 0 8px #fff, 0 0 14px #5b7cfa;
-    opacity: 0;
-    animation: sparkBurst 2.4s ease-in-out infinite;
-  }
-
-  .sparkA { animation-delay: 0s; --sparkX: -12px; }
-  .sparkB {
-    animation-delay: 0.15s;
-    box-shadow: 0 0 8px #fff, 0 0 14px #ED3542;
-    --sparkX: 14px;
-  }
-  .sparkC {
-    animation-delay: 0.3s;
-    box-shadow: 0 0 8px #fff, 0 0 14px #7c5cfc;
-    --sparkX: -6px;
-  }
-
-  @keyframes powerTravel {
-    0% { top: -8%; opacity: 0; transform: scaleY(0.7); }
-    12% { opacity: 1; transform: scaleY(1); }
-    78% { opacity: 1; transform: scaleY(1.05); }
-    100% { top: 92%; opacity: 0; transform: scaleY(0.65); }
-  }
-
-  @keyframes powerPulse {
-    0%, 100% { opacity: 0.35; }
-    50% { opacity: 0.85; }
-  }
-
-  @keyframes sparkBurst {
-    0%, 65% {
-      top: 10%;
-      opacity: 0;
-      transform: translateX(0) scale(0.4);
-    }
-    72% {
-      opacity: 1;
-      transform: translateX(0) scale(1);
-    }
-    100% {
-      top: 88%;
-      opacity: 0;
-      transform: translateX(var(--sparkX, 10px)) scale(0.2);
-    }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .powerBolt,
-    .powerGlow,
-    .powerSpark,
-    .childNode,
-    .visualCard,
-    .visualGlow,
-    .big {
-      animation: none;
-    }
-
-    .visualCard:hover {
-      transform: none;
-    }
-
-    .powerBolt {
-      top: 40%;
-      opacity: 0.7;
-    }
-  }
-
-  .factGrid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 1rem;
-  }
-
-  .factCard {
-    padding: 1.35rem;
-    background: var(--colorSurface);
-    border: 1px solid var(--colorBorder);
-    border-radius: var(--radiusMd);
-    text-align: center;
-  }
-
-  .factCard span {
-    display: block;
-    font-size: 0.72rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--colorTextMuted);
-    margin-bottom: 0.4rem;
-  }
-
-  .factCard strong {
-    font-family: var(--fontDisplay);
-    font-size: 1.05rem;
-    color: var(--colorInk);
-  }
-
-  .registrySection {
-    position: relative;
-    padding: 6rem 2rem;
-    overflow: hidden;
-    background:
-      radial-gradient(ellipse 50% 60% at 78% 55%, rgba(58, 120, 255, 0.16), transparent 70%),
-      radial-gradient(ellipse 40% 50% at 92% 20%, rgba(139, 108, 255, 0.14), transparent 70%),
-      var(--colorSurface);
-  }
-
-  .registryInner {
-    max-width: 1200px;
-    margin: 0 auto;
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: 4rem;
-    align-items: center;
+  .presenceInner .btnPrimary {
+    margin-top: 0.75rem;
   }
 
   .registryIntro {
-    max-width: 760px;
+    max-width: 800px;
     margin: 0 auto 4.5rem;
     text-align: center;
   }
@@ -977,9 +470,6 @@ const leaders = [
   }
 
   .registryFlags {
-    list-style: none;
-    margin: 1.75rem 0 0;
-    padding: 0;
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
@@ -990,304 +480,94 @@ const leaders = [
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
-    padding: 0.55rem 1rem;
+    padding: 0.55rem 1.1rem;
+    font-size: 0.925rem;
+    font-weight: 500;
+    color: var(--colorInk);
     border: 1px solid var(--colorBorder);
     border-radius: 999px;
-    background: var(--colorCard);
-    color: var(--colorInk);
-    font-weight: 600;
-    font-size: 0.9rem;
   }
 
   .registryFlags .flag {
     flex: none;
     border-radius: 2px;
-    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.25);
+    box-shadow: 0 0 0 1px var(--colorBorder);
+  }
+
+  .registryInner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 4rem;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
   }
 
   .registryInner + .registryInner {
-    margin-top: 6rem;
+    margin-top: 5.5rem;
   }
 
   .registryReverse .registryCopy {
     order: 2;
   }
 
-  .registryLead {
-    font-size: 1.05rem;
-    line-height: 1.7;
-    color: var(--colorText);
-    margin: 1rem 0 2rem;
-    max-width: 520px;
+  .registryCopy .sectionTitle {
+    font-size: clamp(1.65rem, 3.2vw, 2.25rem);
   }
 
-  .registryFacts {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0.75rem;
+  .registryLead {
+    max-width: 560px;
+    margin: 1rem 0 1.75rem;
+    font-size: 1.0625rem;
+    line-height: 1.7;
+    color: var(--colorTextMuted);
   }
 
   .registryRow {
-    padding: 1rem 1.1rem;
-    background: var(--colorCard);
-    border: 1px solid var(--colorBorder);
-    border-radius: var(--radiusMd);
-    min-width: 0;
+    display: grid;
+    grid-template-columns: 11rem minmax(0, 1fr);
+    gap: 1rem;
+    padding: 0.85rem 0;
+    border-top: 1px solid var(--colorBorder);
   }
 
   .registryRow dt {
-    font-size: 0.7rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
     color: var(--colorTextMuted);
-    margin-bottom: 0.3rem;
   }
 
   .registryRow dd {
-    font-family: var(--fontDisplay);
-    font-size: 0.98rem;
-    font-weight: 600;
+    font-weight: 500;
     color: var(--colorInk);
     overflow-wrap: break-word;
   }
 
-  /* The reveal animation leaves clip-path: inset(0), which would cut off the glow and ghost panels. */
-  .registryVisual,
-  .registryVisual.scrollRevealed {
-    clip-path: none;
-  }
-
-  .registryVisual {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    min-width: 0;
-  }
-
-  /* The certificate floats like a holographic panel, tilted and cropped. */
-  .certStage {
-    position: relative;
-    width: min(100%, 420px);
-    perspective: 1400px;
-    padding: 2rem 1.5rem;
-  }
-
   .certFrame {
-    position: relative;
-    margin: 0;
-    aspect-ratio: 698 / 600;
-    border-radius: 14px;
-    overflow: hidden;
-    border: 1px solid rgba(120, 165, 255, 0.55);
-    box-shadow:
-      0 0 0 1px rgba(139, 108, 255, 0.25),
-      0 0 28px rgba(70, 130, 255, 0.35),
-      0 0 80px rgba(139, 108, 255, 0.22),
-      0 30px 60px rgba(0, 0, 0, 0.55);
-    transform: rotateY(-16deg) rotateX(7deg) rotateZ(1deg);
-    transform-style: preserve-3d;
-    transition: transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
-    animation: certFloat 7s ease-in-out infinite;
+    display: grid;
+    place-items: center;
+    padding: clamp(1.25rem, 4vw, 2.5rem);
+    background: var(--colorSurfaceElevated);
+    border-radius: var(--radiusLg);
   }
 
   .certFrame img {
-    display: block;
     width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: top center;
-    -webkit-mask-image: linear-gradient(180deg, #000 62%, rgba(0, 0, 0, 0.35) 88%, transparent 100%);
-    mask-image: linear-gradient(180deg, #000 62%, rgba(0, 0, 0, 0.35) 88%, transparent 100%);
-  }
-
-  /* Blue tint and corner brackets, like a projected screen. */
-  .certFrame::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    z-index: 1;
-    background: linear-gradient(160deg, rgba(80, 140, 255, 0.14), transparent 40%, rgba(139, 108, 255, 0.18));
-    pointer-events: none;
-  }
-
-  .certFrame::after {
-    content: '';
-    position: absolute;
-    inset: 8px;
-    z-index: 2;
-    pointer-events: none;
-    background:
-      linear-gradient(#8fb4ff, #8fb4ff) top left / 18px 2px no-repeat,
-      linear-gradient(#8fb4ff, #8fb4ff) top left / 2px 18px no-repeat,
-      linear-gradient(#8fb4ff, #8fb4ff) top right / 18px 2px no-repeat,
-      linear-gradient(#8fb4ff, #8fb4ff) top right / 2px 18px no-repeat,
-      linear-gradient(#b49cff, #b49cff) bottom left / 18px 2px no-repeat,
-      linear-gradient(#b49cff, #b49cff) bottom left / 2px 18px no-repeat,
-      linear-gradient(#b49cff, #b49cff) bottom right / 18px 2px no-repeat,
-      linear-gradient(#b49cff, #b49cff) bottom right / 2px 18px no-repeat;
-    filter: drop-shadow(0 0 4px rgba(143, 180, 255, 0.8));
-  }
-
-  .certScan {
-    position: absolute;
-    left: 0;
-    right: 0;
-    top: -30%;
-    height: 30%;
-    z-index: 1;
-    background: linear-gradient(180deg, transparent, rgba(120, 170, 255, 0.18), transparent);
-    animation: certScan 5.5s linear infinite;
-    pointer-events: none;
-  }
-
-  .certStage:hover .certFrame {
-    transform: rotateY(-6deg) rotateX(3deg) rotateZ(0deg);
-  }
-
-  /* Out-of-focus panels behind the certificate. */
-  .certGhost {
-    position: absolute;
-    border-radius: 10px;
-    border: 1px solid rgba(120, 165, 255, 0.45);
-    background:
-      repeating-linear-gradient(180deg, rgba(150, 185, 255, 0.4) 0 2px, transparent 2px 9px) 14px 16px / 55% 60% no-repeat,
-      rgba(25, 40, 90, 0.35);
-    box-shadow: 0 0 24px rgba(70, 130, 255, 0.3);
-    filter: blur(2.5px);
-    opacity: 0.75;
-    animation: certFloat 9s ease-in-out infinite;
-    pointer-events: none;
-  }
-
-  .ghostA {
-    width: 44%;
-    height: 30%;
-    left: -18%;
-    top: 4%;
-    transform: rotate(-8deg);
-    animation-delay: -2s;
-  }
-
-  .ghostB {
-    width: 38%;
-    height: 26%;
-    right: -16%;
-    top: 30%;
-    transform: rotate(7deg);
-    filter: blur(4px);
-    opacity: 0.55;
-    animation-delay: -4s;
-  }
-
-  .ghostC {
-    width: 34%;
-    height: 22%;
-    left: -10%;
-    bottom: 2%;
-    transform: rotate(5deg);
-    filter: blur(5px);
-    opacity: 0.45;
-    border-color: rgba(180, 156, 255, 0.45);
-    animation-delay: -6s;
+    max-width: 400px;
+    height: auto;
+    border-radius: 6px;
+    box-shadow: var(--shadowLift);
   }
 
   .certCaption {
-    margin-top: 0.75rem;
-    font-size: 0.8rem;
-    color: var(--colorTextMuted);
+    margin-top: 0.85rem;
+    font-size: 0.875rem;
     text-align: center;
-  }
-
-  @keyframes certFloat {
-    0%,
-    100% {
-      translate: 0 0;
-    }
-    50% {
-      translate: 0 -10px;
-    }
-  }
-
-  @keyframes certScan {
-    to {
-      top: 100%;
-    }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .certFrame,
-    .certGhost,
-    .certScan {
-      animation: none;
-    }
-  }
-
-  @media (max-width: 900px) {
-    .registrySection {
-      padding: 4.5rem 1.25rem;
-    }
-
-    .registryInner + .registryInner {
-      margin-top: 4rem;
-    }
-
-    .registryReverse .registryCopy {
-      order: 0;
-    }
-
-    .registryInner {
-      grid-template-columns: minmax(0, 1fr);
-      gap: 2.5rem;
-    }
-
-    .certFrame {
-      transform: rotateY(-10deg) rotateX(5deg);
-    }
-  }
-
-  @media (max-width: 520px) {
-    .registryFacts {
-      grid-template-columns: minmax(0, 1fr);
-    }
-
-    .certStage {
-      width: min(100%, 320px);
-      padding: 1.5rem 1rem;
-    }
-
-    .ghostA {
-      left: -6%;
-    }
-
-    .ghostB {
-      right: -6%;
-    }
-
-    .ghostC {
-      left: -4%;
-    }
-  }
-
-  .leadershipSection {
-    padding: 5rem 2rem;
-    background: var(--colorSurface);
-  }
-
-  .leadershipInner {
-    max-width: 1200px;
-    margin: 0 auto;
-  }
-
-  .leadershipHeader {
-    max-width: 640px;
-    margin-bottom: 2.5rem;
+    color: var(--colorTextMuted);
   }
 
   .leadershipGrid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 1.25rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
   }
 
   /* An odd card out spans the full row instead of sitting alone in one column. */
@@ -1296,120 +576,58 @@ const leaders = [
   }
 
   .leaderCard {
-    padding: 1.75rem;
+    padding: 2rem;
     background: var(--colorCard);
-    border: 1px solid var(--colorBorder);
-    border-radius: var(--radiusMd);
-    transition:
-      transform 0.45s var(--easeOutExpo),
-      box-shadow 0.45s ease;
-  }
-
-  .leaderCard:hover {
-    transform: translateY(-4px);
-    box-shadow: var(--shadowSoft);
+    border-radius: var(--radiusLg);
   }
 
   .leaderCard h3 {
-    font-size: 1.15rem;
-    margin-bottom: 0.35rem;
-  }
-
-  .leaderRole {
-    font-size: 0.88rem;
-    font-weight: 600;
-    color: var(--colorBrand);
-    margin-bottom: 0.85rem !important;
+    margin-bottom: 0.25rem;
+    font-size: 1.3rem;
+    font-weight: 500;
   }
 
   .leaderCard p {
-    color: var(--colorTextMuted);
-    font-size: 0.95rem;
     line-height: 1.65;
+    color: var(--colorTextMuted);
+  }
+
+  .leaderCard .leaderRole {
+    margin-bottom: 0.85rem;
+    font-weight: 600;
+    color: var(--colorBrand);
   }
 
   .leadershipCta {
-    margin-top: 2rem;
+    margin-top: 2.5rem;
     text-align: center;
-  }
-
-  .cultureSection {
-    padding: 5rem 2rem;
-    background: var(--colorCard);
-  }
-
-  .cultureInner {
-    max-width: 760px;
-    margin: 0 auto;
-  }
-
-  .cultureInner p {
-    color: var(--colorTextMuted);
-    font-size: 1.05rem;
-    margin-bottom: 1.1rem;
-  }
-
-  .presenceSection {
-    padding: 5rem 2rem;
-    background: var(--colorSurface);
-  }
-
-  .presenceInner {
-    max-width: 1100px;
-    margin: 0 auto;
-    display: grid;
-    grid-template-columns: 1.1fr 0.9fr;
-    gap: 3rem;
-    align-items: center;
-  }
-
-  .presenceCopy p {
-    color: var(--colorTextMuted);
-    margin-bottom: 1rem;
-  }
-
-  .presenceCopy .btnPrimary {
-    margin-top: 0.75rem;
-  }
-
-  .presenceMap {
-    position: relative;
-    min-height: 280px;
-    border-radius: var(--radiusLg);
-    background:
-      radial-gradient(circle at 30% 35%, rgba(237, 53, 66, 0.18), transparent 40%),
-      radial-gradient(circle at 70% 60%, rgba(91, 124, 250, 0.16), transparent 35%),
-      linear-gradient(160deg, #0e1420, #1a2233);
-    display: grid;
-    place-items: center;
-    padding: 2rem;
-    overflow: hidden;
-  }
-
-  .mapCopy {
-    text-align: center;
-    color: white;
-  }
-
-  .mapCopy strong {
-    display: block;
-    font-family: var(--fontDisplay);
-    font-size: clamp(1.4rem, 2.5vw, 1.9rem);
-    margin-bottom: 0.5rem;
-  }
-
-  .mapCopy span {
-    color: rgba(255, 255, 255, 0.7);
-    font-size: 1rem;
   }
 
   @media (max-width: 900px) {
     .storyGrid,
+    .registryInner {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 2.5rem;
+    }
+
     .principlesGrid,
-    .factGrid,
-    .leadershipGrid,
-    .presenceInner {
-      grid-template-columns: 1fr;
+    .leadershipGrid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .registryReverse .registryCopy {
+      order: 0;
+    }
+  }
+
+  @media (max-width: 520px) {
+    .registryRow {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0.1rem;
+    }
+
+    .glance {
+      padding: 0.5rem 1.35rem;
     }
   }
 </style>

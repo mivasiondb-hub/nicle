@@ -12,19 +12,9 @@ interface Props {
 const { label, title, subtitle, rotatingTitles, rotatingSubtitles, primaryCta, secondaryCta } = Astro.props;
 ---
 
-<section class="pageHero" data-hero>
-  <div class="pageHeroBg" aria-hidden="true">
-    <div class="orb orbA" data-parallax="0.35"></div>
-    <div class="orb orbB" data-parallax="0.2"></div>
-    <div class="orb orbC" data-parallax="0.15"></div>
-    <div class="gridOverlay"></div>
-  </div>
-
-  <div class="pageHeroInner" data-hero-content>
-    <span class="pageBadge">
-      <span class="badgePulse"></span>
-      {label}
-    </span>
+<section class="pageHero">
+  <div class="pageHeroInner">
+    <span class="pageBadge">{label}</span>
 
     <h1
       class="pageTitle"
@@ -45,9 +35,6 @@ const { label, title, subtitle, rotatingTitles, rotatingSubtitles, primaryCta, s
         {primaryCta && (
           <a href={primaryCta.href} class="btnPrimary">
             {primaryCta.label}
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
           </a>
         )}
         {secondaryCta && (
@@ -56,8 +43,6 @@ const { label, title, subtitle, rotatingTitles, rotatingSubtitles, primaryCta, s
       </div>
     )}
   </div>
-
-  <div class="pageCurve" aria-hidden="true"></div>
 </section>
 
 <script>
@@ -66,6 +51,7 @@ const { label, title, subtitle, rotatingTitles, rotatingSubtitles, primaryCta, s
     const subtitleEl = document.querySelector<HTMLElement>('[data-rotator-subtitles]');
 
     if (!titleEl && !subtitleEl) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
     let titles: string[] = [];
     let subtitles: string[] = [];
@@ -130,236 +116,58 @@ const { label, title, subtitle, rotatingTitles, rotatingSubtitles, primaryCta, s
 
 <style>
   .pageHero {
-    position: relative;
-    min-height: 58vh;
-    display: flex;
-    align-items: flex-end;
-    padding: calc(var(--headerHeight) + 4rem) 2rem 6rem;
-    background: linear-gradient(160deg, var(--colorHeroStart), var(--colorHeroMid) 55%, var(--colorHeroEnd));
-    overflow: hidden;
-  }
-
-  .pageHeroBg {
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-  }
-
-  .orb {
-    position: absolute;
-    border-radius: 50%;
-    filter: blur(50px);
-    will-change: transform;
-  }
-
-  .orbA {
-    top: -10%;
-    right: -5%;
-    width: 480px;
-    height: 480px;
-    background: radial-gradient(circle, rgba(255, 255, 255, 0.1), transparent 65%);
-    animation: floatOrb 11s ease-in-out infinite alternate;
-  }
-
-  .orbB {
-    bottom: 10%;
-    left: -8%;
-    width: 380px;
-    height: 380px;
-    background: radial-gradient(circle, rgba(190, 194, 205, 0.08), transparent 65%);
-    animation: floatOrb 9s ease-in-out infinite alternate-reverse;
-  }
-
-  .orbC {
-    top: 40%;
-    left: 45%;
-    width: 260px;
-    height: 260px;
-    background: radial-gradient(circle, rgba(255, 255, 255, 0.06), transparent 65%);
-  }
-
-  @keyframes floatOrb {
-    from { transform: translate(0, 0) scale(1); }
-    to { transform: translate(18px, -24px) scale(1.05); }
-  }
-
-  .gridOverlay {
-    position: absolute;
-    inset: 0;
-    background-image:
-      linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
-    background-size: 72px 72px;
-    mask-image: radial-gradient(ellipse 80% 70% at 50% 40%, black, transparent);
+    padding: calc(var(--headerHeight) + clamp(3.5rem, 8vw, 6.5rem)) 1.5rem clamp(3.5rem, 7vw, 5.5rem);
+    background: var(--colorBg);
   }
 
   .pageHeroInner {
-    position: relative;
-    z-index: 2;
-    max-width: 900px;
+    max-width: 880px;
     margin: 0 auto;
-    width: 100%;
-    will-change: transform, opacity;
+    text-align: center;
   }
 
   .pageBadge {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    padding: 0.4rem 0.95rem;
-    margin-bottom: 1.25rem;
-    font-size: 0.75rem;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: rgba(255, 255, 255, 0.88);
-    background: rgba(255, 255, 255, 0.06);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    border-radius: 999px;
-    animation: riseIn 0.35s var(--easeOutExpo) both;
-  }
-
-  .badgePulse {
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    background: #ffffff;
-    box-shadow: 0 0 12px rgba(255, 255, 255, 0.6);
-    animation: pulse 2.2s ease-in-out infinite;
-  }
-
-  @keyframes pulse {
-    0%, 100% { opacity: 1; transform: scale(1); }
-    50% { opacity: 0.55; transform: scale(0.85); }
+    display: block;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--colorBrand);
   }
 
   .pageTitle {
-    font-size: clamp(2.4rem, 6vw, 4.25rem);
-    font-weight: 800;
-    color: var(--colorWhite);
-    margin-bottom: 1.15rem;
-    animation: riseIn 0.35s var(--easeOutExpo) both;
     min-height: 1.2em;
-  }
-
-  .titleSlideText {
-    display: inline-block;
-    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.35s ease, filter 0.35s ease;
-    will-change: transform, opacity;
-  }
-
-  .titleSlideText.slideOut {
-    transform: translateY(-24px);
-    opacity: 0;
-    filter: blur(4px);
-  }
-
-  .titleSlideText.slideIn {
-    transform: translateY(24px);
-    opacity: 0;
-    filter: blur(4px);
-  }
-
-  .pageTitle :global(.accent) {
-    /* Chrome: a light band sliding across glossy silver. */
-    background: linear-gradient(110deg, #ffffff 8%, #9ea2ad 30%, #ffffff 46%, #6f737e 64%, #e9eaee 82%, #ffffff 100%);
-    background-size: 200% auto;
-    background-clip: text;
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    animation: accentShiftHero 8s ease-in-out infinite;
-  }
-
-  @keyframes accentShiftHero {
-    0%,
-    100% {
-      background-position: 0% center;
-    }
-    50% {
-      background-position: 100% center;
-    }
+    margin-bottom: 1.25rem;
+    font-size: clamp(2.35rem, 6.2vw, 4.25rem);
+    font-weight: 500;
+    letter-spacing: -0.04em;
+    line-height: 1.1;
   }
 
   .pageSubtitle {
-    font-size: clamp(1.05rem, 2vw, 1.25rem);
-    color: rgba(255, 255, 255, 0.7);
-    max-width: 640px;
-    line-height: 1.7;
-    animation: riseIn 0.35s var(--easeOutExpo) both;
     min-height: 2.8em;
+    max-width: 660px;
+    margin: 0 auto;
+    font-size: clamp(1.05rem, 2vw, 1.2rem);
+    line-height: 1.65;
+    color: var(--colorTextMuted);
   }
 
+  .titleSlideText,
   .subtitleSlideText {
     display: inline-block;
-    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.35s ease;
-    will-change: transform, opacity;
+    transition: opacity 0.3s ease;
   }
 
-  .subtitleSlideText.slideOut {
-    transform: translateY(-16px);
-    opacity: 0;
-  }
-
-  .subtitleSlideText.slideIn {
-    transform: translateY(16px);
+  .slideOut,
+  .slideIn {
     opacity: 0;
   }
 
   .pageActions {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.85rem;
+    justify-content: center;
+    gap: 0.75rem;
     margin-top: 2rem;
-    animation: riseIn 0.35s var(--easeOutExpo) both;
-  }
-
-  .pageCurve {
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    height: 140px;
-    background: linear-gradient(180deg, transparent, var(--colorBg));
-    clip-path: none;
-    pointer-events: none;
-    z-index: 3;
-  }
-
-  @keyframes riseIn {
-    from {
-      transform: translateY(10px);
-    }
-    to {
-      transform: translateY(0);
-    }
-  }
-
-  @media (max-width: 640px) {
-    .pageHero {
-      min-height: 52vh;
-      padding: calc(var(--headerHeight) + 3rem) 1.25rem 5rem;
-    }
-
-    .orb {
-      will-change: auto;
-      animation: none;
-      filter: none;
-    }
-
-    .orbB,
-    .orbC {
-      display: none;
-    }
-
-    .pageHeroInner {
-      will-change: auto;
-    }
-
-    .pageBadge,
-    .pageTitle,
-    .pageSubtitle,
-    .pageActions {
-      animation: none;
-    }
   }
 </style>

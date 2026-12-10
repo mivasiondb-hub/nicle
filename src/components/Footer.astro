@@ -1,5 +1,5 @@
 <footer class="siteFooter">
-  <div class="footerTop" data-scroll-reveal data-stagger>
+  <div class="footerTop">
     <div class="footerBrand">
       <img
         src="/nicle-logo.png"
@@ -11,14 +11,13 @@
         decoding="sync"
       />
       <p class="footerTagline">
-        Building the future of human connection through AI, social platforms, and secure communication.
+        AI-powered communication and social products for positive human connection.
       </p>
-      <a href="/products" class="btnPrimary footerCta">Explore products</a>
     </div>
 
     <div class="footerLinks">
       <div class="footerCol">
-        <h4 class="footerHeading">Navigate</h4>
+        <h2 class="footerHeading">Explore</h2>
         <a href="/about">About</a>
         <a href="/products">Products</a>
         <a href="/team">Team</a>
@@ -26,14 +25,14 @@
         <a href="/contact">Contact</a>
       </div>
       <div class="footerCol">
-        <h4 class="footerHeading">Products</h4>
+        <h2 class="footerHeading">Products</h2>
         <a href="/nicerwave">Nicer Wave</a>
         <a href="/nicerapp">NicerApp</a>
         <a href="/nicer-ai-plus">Nicer AI Plus</a>
         <a href="/download">Download the apps</a>
       </div>
       <div class="footerCol">
-        <h4 class="footerHeading">Company</h4>
+        <h2 class="footerHeading">Company</h2>
         <a href="/team">Leadership</a>
         <a href="/about">Our story</a>
         <a href="/help">Help Center</a>
@@ -51,7 +50,7 @@
 
   <div class="footerBottom">
     <p class="footerLegal">
-      &copy; {new Date().getFullYear()} Nicle, Inc., a Delaware corporation <span class="footerRc">(Reg. No. 10843843)</span>, and Nicle PLC <span class="footerRc">(RC 9906392)</span>.
+      &copy; {new Date().getFullYear()} Nicle, Inc., a Delaware corporation <span class="footerRc">(Reg. No. 10843843)</span>.
     </p>
     <ul class="footerOffices" aria-label="Offices">
       <li>
@@ -65,90 +64,33 @@
         <address>1 Nicle Way, Port Harcourt 500101, Rivers, Nigeria</address>
       </li>
     </ul>
-    <a
-      href="https://www.allthingswebtechnology.com/"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="footerParent"
-    >
-      <span>A subsidiary of</span>
-      <span class="parentName"><strong>All Things Web Technology Inc.</strong>
-      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" /></svg></span>
-    </a>
   </div>
 </footer>
 
 <style>
   .siteFooter {
-    position: relative;
-    overflow: hidden;
-    background:
-      radial-gradient(ellipse 60% 80% at 50% 120%, rgba(237, 53, 66, 0.16), transparent 60%),
-      radial-gradient(ellipse 40% 60% at 90% 0%, rgba(139, 108, 255, 0.1), transparent 60%),
-      linear-gradient(180deg, rgba(4, 5, 9, 0.6), var(--colorBgDeep));
+    padding: 4rem 1.5rem 2rem;
     color: var(--colorTextMuted);
-    padding: 5rem 2rem 2rem;
-    isolation: isolate;
-  }
-
-  .siteFooter::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 1px;
-    background: linear-gradient(90deg, transparent, rgba(255, 93, 105, 0.7), rgba(139, 108, 255, 0.7), transparent);
-  }
-
-  .siteFooter::after {
-    content: 'NICLE';
-    position: absolute;
-    left: 50%;
-    bottom: -0.18em;
-    transform: translateX(-50%);
-    font-family: var(--fontDisplay);
-    font-weight: 700;
-    font-size: clamp(6rem, 22vw, 20rem);
-    letter-spacing: -0.04em;
-    line-height: 1;
-    background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), transparent 75%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-    pointer-events: none;
-    z-index: -1;
-    white-space: nowrap;
-  }
-
-  .footerCol a {
-    color: var(--colorText);
+    background: var(--colorSurface);
+    border-top: 1px solid var(--colorBorder);
   }
 
   .footerTop {
     display: grid;
     grid-template-columns: 1.2fr 1.8fr;
     gap: 4rem;
-    max-width: 1280px;
-    margin: 0 auto 3.5rem;
+    max-width: 1200px;
+    margin: 0 auto 3rem;
   }
 
   .footerLogo {
-    height: 34px;
     width: auto;
-    margin-bottom: 1.15rem;
+    height: 34px;
+    margin-bottom: 1rem;
   }
 
   .footerTagline {
-    font-size: 0.95rem;
-    line-height: 1.65;
     max-width: 320px;
-    margin-bottom: 1.5rem;
-  }
-
-  .footerCta {
-    padding: 0.7rem 1.35rem;
-    font-size: 0.8125rem;
   }
 
   .footerLinks {
@@ -160,52 +102,56 @@
   .footerCol {
     display: flex;
     flex-direction: column;
-    gap: 0.7rem;
+    align-items: flex-start;
   }
 
   .footerHeading {
-    font-family: var(--fontDisplay);
-    font-size: 0.8rem;
-    font-weight: 700;
-    color: var(--colorWhite);
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    margin-bottom: 0.35rem;
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+    letter-spacing: 0;
   }
 
   .footerCol a {
-    font-size: 0.9rem;
-    transition: color 0.25s ease, transform 0.25s var(--easeOutExpo);
+    padding: 0.35rem 0;
+    font-size: 0.925rem;
+    color: var(--colorText);
   }
 
   .footerCol a:hover {
     color: var(--colorBrand);
-    transform: translateX(3px);
+    text-decoration: underline;
+    text-underline-offset: 4px;
   }
 
-  /* Legal block: copyright, the two offices, then the parent company link, in one tight centred stack. */
+  .footerCol .footerSocial {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+  }
+
+  /* Legal block: copyright, then the two offices on one line. */
   .footerBottom {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 0.6rem;
-    max-width: 1280px;
+    max-width: 1200px;
     margin: 0 auto;
     padding-top: 1.6rem;
-    border-top: 1px solid rgba(255, 255, 255, 0.08);
-    font-size: 0.8125rem;
+    border-top: 1px solid var(--colorBorder);
+    font-size: 0.84rem;
     text-align: center;
   }
 
   .footerLegal {
-    color: var(--colorTextMuted);
     line-height: 1.6;
   }
 
+  .footerRc {
+    white-space: nowrap;
+  }
+
   .footerOffices {
-    list-style: none;
-    margin: 0;
-    padding: 0;
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
@@ -213,12 +159,10 @@
     gap: 0.4rem 0;
   }
 
-  /* Plain text on one straight line, split by a thin rule. */
   .footerOffices li {
     display: inline-flex;
     align-items: center;
     gap: 0.45rem;
-    color: var(--colorTextMuted);
     line-height: 1.4;
     text-align: left;
   }
@@ -228,7 +172,7 @@
     width: 1px;
     height: 0.95rem;
     margin: 0 1.1rem;
-    background: rgba(255, 255, 255, 0.18);
+    background: var(--colorBorderStrong);
   }
 
   .footerOffices address {
@@ -238,96 +182,19 @@
   .officeFlag {
     flex: none;
     border-radius: 2px;
-    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.2);
+    box-shadow: 0 0 0 1px var(--colorBorder);
   }
 
   .officeLabel {
     flex: none;
-    font-weight: 700;
-    color: var(--colorInk);
-  }
-
-  .footerParent {
-    display: inline-flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 0.2rem 0.35rem;
-    font-size: 0.78rem;
-    color: var(--colorTextMuted);
-    transition: color 0.25s ease;
-  }
-
-  .parentName {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.35rem;
-    white-space: nowrap;
-  }
-
-  .footerParent strong {
     font-weight: 600;
     color: var(--colorInk);
-    background-image: linear-gradient(currentColor, currentColor);
-    background-repeat: no-repeat;
-    background-position: 0 100%;
-    background-size: 100% 1px;
-    padding-bottom: 1px;
-    transition: background-size 0.3s ease;
   }
-
-  .footerParent svg {
-    color: var(--colorInk);
-    transition: transform 0.3s var(--easeOutExpo);
-  }
-
-  .footerParent:hover {
-    color: var(--colorText);
-  }
-
-  .footerParent:hover svg {
-    transform: translate(2px, -2px);
-  }
-
-  .footerParent:focus-visible {
-    outline: 2px solid #fff;
-    outline-offset: 4px;
-    border-radius: 4px;
-  }
-
-
-
-
-  .footerSocial {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.45rem;
-  }
-
-  .footerRc {
-    white-space: nowrap;
-    color: var(--colorText);
-    font-weight: 600;
-  }
-
-
-
-
 
   @media (max-width: 900px) {
-    .siteFooter {
-      padding: 3.5rem 1.5rem 2rem;
-    }
-
     .footerTop {
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
       gap: 2.5rem;
-      margin-bottom: 2.5rem;
-    }
-
-    .footerLinks {
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.5rem;
     }
   }
 
@@ -340,7 +207,6 @@
     .footerOffices {
       flex-direction: column;
       align-items: stretch;
-      gap: 0.4rem;
       width: 100%;
       max-width: 360px;
     }
@@ -360,13 +226,6 @@
 
     .footerOffices li + li::before {
       display: none;
-    }
-  }
-
-  @media (max-width: 420px) {
-    .footerLinks {
-      grid-template-columns: 1fr;
-      gap: 1.75rem;
     }
   }
 </style>

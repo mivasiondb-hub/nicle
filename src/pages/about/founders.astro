@@ -11,18 +11,18 @@ const coFounder = leadership[1];
 
 <BaseLayout
   title="Founders | Meet the Visionary Founders of Nicle, Inc."
-  description="Meet the founders of Nicle, Inc. and All Things Web Technology Inc. — Mr. Highness HC and Mr. Justice Friday, building the Nicer Ecosystem and next-generation AI."
+  description="Meet the founders of Nicle, Inc., Highness Chinedu and Justice Friday, building the Nicer Ecosystem and next-generation AI."
   activeNav="founders"
   image="/og-default.png"
   canonical="/about/founders"
-  keywords="Nicle founders, Highness HC, Justice Friday, All Things Web Technology, Nicer Ecosystem founders, AI leadership, Knowledge Graph"
+  keywords="Nicle founders, Highness Chinedu, Highness HC, Justice Friday, Nicer Ecosystem founders, AI leadership, Knowledge Graph"
 >
   <Header active="founders" />
   <main>
     <PageHero
       label="Founders"
       title='Meet the founders of <span class="accent">Nicle</span>'
-      subtitle="The visionary leadership and engineering minds behind Nicle, Inc. and All Things Web Technology Inc. — shaping the future of AI and the Nicer Ecosystem."
+      subtitle="Highness Chinedu and Justice Friday co-founded Nicle to build AI-powered products for positive human connection."
       primaryCta={{ label: 'Explore team', href: '/team' }}
       secondaryCta={{ label: 'About Nicle', href: '/about' }}
     />
@@ -32,7 +32,7 @@ const coFounder = leadership[1];
         <span class="sectionLabel">Founding Vision</span>
         <h2 class="sectionTitle">Building technology that empowers humanity</h2>
         <p class="sectionLead">
-          At Nicle, Inc., our founders combine deep technical expertise with visionary leadership to build transformative AI-powered platforms. Click on any founder to explore their full Knowledge Graph profile, verified entity dossier, and career milestones.
+          At Nicle, Inc., our founders combine deep technical expertise with visionary leadership to build transformative AI-powered platforms. Open a profile to read more about each founder.
         </p>
       </div>
 
@@ -40,7 +40,7 @@ const coFounder = leadership[1];
         <!-- CEO & Founder -->
         <article class="founderCard">
           <div class="founderCardHeader">
-            <a href={`/team/${ceo.slug}`} class="founderAvatarLink" aria-label={`View ${ceo.name}'s Knowledge Graph Profile`}>
+            <a href={`/team/${ceo.slug}`} class="founderAvatarLink" aria-label={`View ${ceo.name}'s profile`}>
               <div
                 class:list={['founderAvatar', { founderAvatarPhoto: !!ceo.photo }]}
                 style={!ceo.photo ? `background: ${ceo.gradient}` : undefined}
@@ -107,7 +107,7 @@ const coFounder = leadership[1];
         <!-- Co-Founder -->
         <article class="founderCard">
           <div class="founderCardHeader">
-            <a href={`/team/${coFounder.slug}`} class="founderAvatarLink" aria-label={`View ${coFounder.name}'s Knowledge Graph Profile`}>
+            <a href={`/team/${coFounder.slug}`} class="founderAvatarLink" aria-label={`View ${coFounder.name}'s profile`}>
               <div
                 class:list={['founderAvatar', { founderAvatarPhoto: !!coFounder.photo }]}
                 style={!coFounder.photo ? `background: ${coFounder.gradient}` : undefined}
@@ -187,10 +187,8 @@ const coFounder = leadership[1];
 
   .sectionLabel {
     display: inline-block;
-    font-size: 0.8125rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
+    font-size: 0.875rem;
+    font-weight: 600;
     color: var(--colorBrand);
     margin-bottom: 0.75rem;
   }
@@ -198,7 +196,7 @@ const coFounder = leadership[1];
   .sectionTitle {
     font-family: var(--fontDisplay);
     font-size: clamp(1.75rem, 3.5vw, 2.5rem);
-    font-weight: 700;
+    font-weight: 600;
     line-height: 1.2;
     color: var(--colorInk);
     margin-bottom: 1rem;
@@ -209,6 +207,7 @@ const coFounder = leadership[1];
     font-size: 1.0625rem;
     line-height: 1.7;
     color: var(--colorTextMuted);
+    margin-inline: auto;
   }
 
   .foundersGrid {
@@ -218,11 +217,9 @@ const coFounder = leadership[1];
   }
 
   .founderCard {
-    background: var(--colorSurfaceElevated);
-    border: 1px solid var(--colorBorder);
+    background: var(--colorSurface);
     border-radius: var(--radiusLg);
     padding: clamp(1.5rem, 4vw, 2.75rem);
-    box-shadow: var(--shadowSoft);
     transition: transform 0.3s var(--easeOutExpo), box-shadow 0.3s var(--easeOutExpo);
   }
 
@@ -262,7 +259,7 @@ const coFounder = leadership[1];
 
   .founderAvatar span {
     font-size: 2.5rem;
-    font-weight: 800;
+    font-weight: 600;
     color: #fff;
     font-family: var(--fontDisplay);
   }
@@ -283,10 +280,8 @@ const coFounder = leadership[1];
     padding: 0.3rem 0.85rem;
     background: var(--colorBrandSoft);
     color: var(--colorBrand);
-    font-size: 0.75rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
+    font-size: 0.875rem;
+    font-weight: 600;
     border-radius: 100px;
     margin-bottom: 0.5rem;
   }
@@ -304,7 +299,7 @@ const coFounder = leadership[1];
   .founderName {
     font-family: var(--fontDisplay);
     font-size: clamp(1.5rem, 2.5vw, 2rem);
-    font-weight: 700;
+    font-weight: 600;
     color: var(--colorInk);
     margin-bottom: 0.25rem;
   }
@@ -353,9 +348,9 @@ const coFounder = leadership[1];
     padding: 0.75rem 1.4rem;
     background: var(--colorBrand);
     color: #ffffff;
-    border-radius: 8px;
+    border-radius: 999px;
     font-size: 0.9rem;
-    font-weight: 700;
+    font-weight: 600;
     text-decoration: none;
     transition: background 0.2s ease, transform 0.2s ease;
   }
@@ -372,7 +367,7 @@ const coFounder = leadership[1];
   .founderBlock h3 {
     font-family: var(--fontDisplay);
     font-size: 1.125rem;
-    font-weight: 700;
+    font-weight: 600;
     color: var(--colorInk);
     margin-bottom: 1rem;
   }
@@ -392,7 +387,7 @@ const coFounder = leadership[1];
 
   .companyCard h4 {
     font-size: 1rem;
-    font-weight: 700;
+    font-weight: 600;
     color: var(--colorInk);
     margin-bottom: 0.25rem;
   }
