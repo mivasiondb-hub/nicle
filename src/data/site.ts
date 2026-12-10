@@ -73,6 +73,6 @@ export const values = [
   },
   {
     title: 'Global ambition',
-    text: 'Incorporated in Delaware, USA, headquartered in Ontario, with branches across Africa and Australia, serving communities worldwide.',
+    text: 'Registered in Delaware, USA, and Nigeria, headquartered in Ontario, with branches across Africa and Australia, serving communities worldwide.',
   },
 ];

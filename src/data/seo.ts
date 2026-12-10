@@ -4,9 +4,9 @@ export const siteUrl = 'https://nicleinc.com';
 export const siteName = 'Nicle, Inc.';
 
 export const defaultSeo = {
-  title: 'Nicle, Inc. | AI Software, Social Platforms & the Nicer Ecosystem',
+  title: 'Nicle, Inc. | Advanced Intelligent Systems for Africa and the World',
   description:
-    'Nicle, Inc. builds the Nicer ecosystem, AI-powered communication and social products for positive human connection. Co-founded by Highness Chinedu and Justice Friday, it was incorporated in Delaware in November 2026.',
+    'Nicle, Inc. builds advanced intelligent systems for Africa and the world: our own AI models and the Nicer ecosystem of communication and social products.',
   image: '/og-default.png',
   imageAlt: 'Nicle, Inc. — building the future of artificial intelligence and human connection',
   type: 'website' as const,
