@@ -83,7 +83,6 @@ export const sitemapPaths = [
   '/team/highness-hc',
   '/team/justice-friday',
   '/team/kiowa-george',
-  '/team/divine-amadi',
   '/news',
   '/contact',
   '/careers',

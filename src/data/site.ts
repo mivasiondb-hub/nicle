@@ -15,8 +15,8 @@ export const products = [
     name: 'NicerApp',
     tagline: 'AI voice messaging',
     description:
-      'An AI-powered messaging and calling app that works even on 2G. Just say "Hey Nicer" to send messages, reply to chats and make calls without touching your phone. It understands Nigerian Pidgin, Igbo, Hausa, Yoruba, Zulu and many other languages, and responds only to your voice.',
-    features: ['Hands-free with "Hey Nicer"', 'Works on 2G networks', 'Pidgin, Igbo, Hausa, Yoruba, Zulu and more', 'Responds only to your voice', 'Works while your phone is locked', 'Messages and calls'],
+      'An AI-powered messaging and calling app that works even on 2G. Just say "Hey Nicer" to send messages, reply to chats and make calls without touching your phone. It understands Nigerian Pidgin, Igbo, Hausa, Yoruba, Zulu and many other languages, and responds only to your voice. It now comes with NicerMail, your own free email address.',
+    features: ['Hands-free with "Hey Nicer"', 'NicerMail: your own free email', 'Works on 2G networks', 'Pidgin, Igbo, Hausa, Yoruba, Zulu and more', 'Responds only to your voice', 'Works while your phone is locked', 'Messages and calls'],
     accent: '#ED3542',
     gradient: 'linear-gradient(145deg, #3a0a10 0%, #ED3542 45%, #7c5cfc 100%)',
     image: '/images/nicerapp-fit.jpeg',

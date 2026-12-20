@@ -43,6 +43,33 @@ const useCases = [
   },
 ];
 
+const mailFeatures = [
+  {
+    title: 'An address that’s yours',
+    text: 'Pick an address like yourname@nicerapp.cloud and write to anyone, on any email service.',
+  },
+  {
+    title: 'Next to your chats',
+    text: 'New emails pop up the moment they arrive, right beside your chats. Send an email into a chat, or keep it as a PDF.',
+  },
+  {
+    title: '7 GB free',
+    text: '7 GB of space comes free with every account, and photos and files up to 25 MB fit in one email.',
+  },
+  {
+    title: 'Safe from scams',
+    text: 'Emails with fake prizes, fake bank messages or requests for your codes go to Spam, and NicerMail tells you why.',
+  },
+  {
+    title: 'Make it yours',
+    text: 'Add your own signature, set an away message when you’re on holiday, and block anyone you don’t want to hear from.',
+  },
+  {
+    title: 'Free, always',
+    text: 'NicerMail is free inside NicerApp. If you ever need more space, you can add it with a one-time payment.',
+  },
+];
+
 const steps = [
   {
     step: '01',
@@ -84,6 +111,10 @@ const faqs = [
   {
     q: 'What is NicerApp?',
     a: 'NicerApp is Nicle’s AI-powered messaging and calling app. Say "Hey Nicer" and it sends messages, replies to chats, makes calls, checks who’s online, plays stories and more, without you touching your phone.',
+  },
+  {
+    q: 'What is NicerMail?',
+    a: 'NicerMail is your own email address, like yourname@nicerapp.cloud, inside NicerApp. You can write to anyone and they can write back, whatever email they use. It comes with 7 GB of space, free.',
   },
   {
     q: 'Does NicerApp work on slow networks?',
@@ -227,6 +258,30 @@ const faqSchema = {
               <p>{item.text}</p>
             </article>
           ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="naUse" id="nicermail">
+      <div class="naUseInner">
+        <div class="naUseHeader" data-scroll-reveal>
+          <span class="sectionLabel">New · NicerMail</span>
+          <h2 class="sectionTitle">Your own email, right inside NicerApp</h2>
+          <p class="naLead">
+            Every NicerApp account can get a free email address. Write to anyone, read new emails
+            next to your chats, and let NicerMail keep scams out of your inbox.
+          </p>
+        </div>
+        <div class="naUseGrid">
+          {mailFeatures.map((item, i) => (
+            <article data-scroll-reveal style={`--revealDelay: ${(i % 3) * 0.08}s`}>
+              <h3>{item.title}</h3>
+              <p>{item.text}</p>
+            </article>
+          ))}
+        </div>
+        <div class="naMailCta" data-scroll-reveal>
+          <a href="https://nicerapp.cloud/api/nicermail/how-it-works" class="btnOutline" target="_blank" rel="noopener noreferrer">See how NicerMail works</a>
         </div>
       </div>
     </section>
@@ -559,6 +614,10 @@ const faqSchema = {
   .naHowHeader,
   .naUseHeader {
     margin-bottom: 2.5rem;
+  }
+
+  .naMailCta {
+    margin-top: 2.5rem;
   }
 
   .naFeatureList {

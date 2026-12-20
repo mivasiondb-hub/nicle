@@ -30,6 +30,11 @@
   ],
   "redirects": [
     {
+      "source": "/team/divine-amadi",
+      "destination": "/team",
+      "permanent": true
+    },
+    {
       "source": "/chatnicer",
       "destination": "/products",
       "permanent": true
